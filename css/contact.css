@@ -1,0 +1,92 @@
+body { background: var(--white); }
+
+/* ─── CONTACT MAIN ─── */
+.contact-main {
+  min-height: calc(100dvh - 220px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--nav-h) + 80px) 48px 80px;
+}
+
+.contact-inner {
+  max-width: 820px;
+  width: 100%;
+  text-align: center;
+}
+
+.contact-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+.contact-kicker::before {
+  content: '';
+  width: 26px;
+  height: 1.5px;
+  background: var(--red);
+  display: block;
+}
+
+.contact-headline {
+  font-family: var(--font);
+  font-size: clamp(28px, 4vw, 52px);
+  font-weight: 300;
+  line-height: 1.25;
+  color: var(--gray-800);
+  letter-spacing: -.02em;
+  margin-bottom: 64px;
+
+}
+
+.contact-headline em {
+  font-style: normal;
+  color: var(--red);
+  font-weight: 400;
+}
+
+.contact-divider {
+  width: 40px;
+  height: 1.5px;
+  background: var(--gray-200);
+  margin: 0 auto 32px;
+}
+
+.contact-entity {
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 8px;
+}
+
+.contact-email {
+  display: block;
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--gray-600);
+  text-decoration: none;
+  transition: color .2s;
+  margin-bottom: 6px;
+}
+.contact-email:hover { color: var(--red); }
+
+.contact-location {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--gray-400);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 768px) {
+  .contact-main { padding: calc(var(--nav-h) + 64px) 24px 72px; }
+}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplicaciones de Marca — Mary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&family=Barlow+Condensed:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/apli.css">
+</head>
+<body class="lang-es">
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge" style="height:38px;">
+  </a>
+  <button class="nav-btn" id="menuBtn" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ MENU OVERLAY ══ -->
+<div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
+  <div class="menu-single-col">
+    <ul class="menu-list">
+      <li class="menu-item">
+        <a href="about.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Acerca de Mary</span>
+          <span class="menu-btn-title en">About Mary</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="index.html#activos" class="menu-title-link cl">
+          <span class="menu-btn-title es">Tono de Marca</span>
+          <span class="menu-btn-title en">Brand Tone</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="identidad.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Identidad de Marca</span>
+          <span class="menu-btn-title en">Brand Identity</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="contact.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Contacto</span>
+          <span class="menu-btn-title en">Contact</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="menu-foot">
+    <div class="lang-row">
+      <button class="lang-btn act" id="btnEs">ES</button>
+      <button class="lang-btn" id="btnEn">EN</button>
+    </div>
+    <span class="menu-copy es">© 2025 Alimentos Mary C.A. — Todos los derechos reservados</span>
+    <span class="menu-copy en">© 2025 Alimentos Mary C.A. — All rights reserved</span>
+  </div>
+</div>
+
+<!-- ══ INTRO — Aplicaciones de Marca ══ -->
+<section class="apli-intro" id="intro">
+
+  <!-- Left column: text + TOC index -->
+  <div class="apli-intro-text">
+    <span class="apli-intro-num">03</span>
+
+    <div class="apli-intro-content">
+      <h1 class="apli-intro-title es">APLICACIONES<br><strong>DE MARCA</strong></h1>
+      <h1 class="apli-intro-title en">BRAND<br><strong>APPLICATIONS</strong></h1>
+
+      <p class="apli-intro-body es">Debido a la variedad de diferentes escenarios en los que la marca podría estar presente, es muy importante usar estas herramientas para homogeneizar y garantizar así un look unificado que le dé poder visual a la marca.</p>
+      <p class="apli-intro-body en">Due to the variety of different scenarios in which the brand may be present, it is very important to use these tools to unify and guarantee a cohesive look that gives the brand its visual power.</p>
+
+      <p class="apli-intro-sub es">Lineamientos que deben tomarse en cuenta según la aplicación</p>
+      <p class="apli-intro-sub en">Guidelines to consider according to each application</p>
+    </div>
+
+    <div class="apli-toc">
+      <a href="#empaques"   class="apli-toc-item"><span class="apli-toc-num">03.01</span><span class="apli-toc-name es">Empaques</span><span class="apli-toc-name en">Packaging</span><span class="apli-toc-arr">→</span></a>
+      <a href="#digital"    class="apli-toc-item"><span class="apli-toc-num">03.02</span><span class="apli-toc-name es">Digital</span><span class="apli-toc-name en">Digital</span><span class="apli-toc-arr">→</span></a>
+      <a href="#exteriores" class="apli-toc-item"><span class="apli-toc-num">03.03</span><span class="apli-toc-name es">Exteriores</span><span class="apli-toc-name en">Outdoor</span><span class="apli-toc-arr">→</span></a>
+    </div>
+
+  </div>
+
+  <!-- Right column: photo -->
+  <div class="apli-intro-photo">
+    <img src="img/intro.png" alt="Aplicaciones de Marca Mary" class="apli-intro-img" onerror="this.style.display='none'">
+    <div class="apli-intro-placeholder">
+      <span class="es">Foto de diseño</span>
+      <span class="en">Design photo</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ══ HERO — 3 column packaging ══ -->
+<section class="apli-hero" id="home">
+
+  <!-- Left column: product images (arroz) -->
+  <div class="apli-col apli-col-left">
+    <div class="apli-photo-grid">
+      <div class="apli-photo"><img src="img/intro3.png" alt="Arroz Premium Mary" onerror="this.style.opacity='.1'"></div>
+    </div>
+  </div>
+
+  <!-- Center column: red panel with title + diagram -->
+  <div class="apli-center">
+    <p class="apli-center-kicker es">03 · Aplicaciones de Marca</p>
+    <p class="apli-center-kicker en">03 · Brand Applications</p>
+
+    <h1 class="apli-center-title es"><em>La Marca</em>en Empaques</h1>
+    <h1 class="apli-center-title en"><em>The Brand</em>on Packaging</h1>
+
+    <!-- Margen diagram -->
+    <div class="apli-diagram">
+      <div class="apli-diag-arrow up"></div>
+      <div class="apli-diag-box">
+        <div class="apli-diag-logo">
+          <img src="img/logo.png" alt="Mary" onerror="this.style.opacity='.2'">
+        </div>
+      </div>
+      <div class="apli-diag-arrow down"></div>
+    </div>
+
+    <p class="apli-center-rule es">Simplemente usar el <strong>ROJO MARY</strong><br>y aplicar el margen de protección</p>
+    <p class="apli-center-rule en">Simply use <strong>MARY RED</strong><br>and apply the protection margin</p>
+  </div>
+
+  <!-- Right column: pasta product images -->
+  <div class="apli-col apli-col-right">
+    <div class="apli-photo-grid">
+      <div class="apli-photo"><img src="img/intro2.png" alt="Pasta Tornillo Mary" onerror="this.style.opacity='.1'"></div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ══ EMPAQUES ══ -->
+<section class="sec" id="empaques">
+  <div class="inner">
+    <div class="kicker es">03 — Empaques</div>
+    <div class="kicker en">03 — Packaging</div>
+    <h2 class="sh rv es">La Marca en Empaques</h2>
+    <h2 class="sh rv en">The Brand on Packaging</h2>
+    <p class="slead rv d1 es">La marca Mary sobre empaques siempre utiliza el Rojo Mary como base. Aplicar el margen de protección garantiza legibilidad y presencia en el punto de venta.</p>
+    <p class="slead rv d1 en">The Mary brand on packaging always uses Mary Red as the base. Applying the protection margin guarantees legibility and presence at the point of sale.</p>
+    <div class="empaques-grid rv d2">
+      <div class="empaque-card">
+        <div class="empaque-img">
+          <img src="img/arroz.png" alt="Arroz Premium Mary" onerror="this.style.background='var(--gray-200)'">
+        </div>
+        <div class="empaque-info">
+          <div class="empaque-name es">Arroz Premium</div>
+          <div class="empaque-name en">Premium Rice</div>
+          <p class="empaque-desc es">Aplicación sobre empaque tipo bolsa. Logo versión fondo blanco, franja Rojo Mary.</p>
+          <p class="empaque-desc en">Application on bag-type packaging. White background logo version, Mary Red band.</p>
+        </div>
+      </div>
+      <div class="empaque-card">
+        <div class="empaque-img">
+          <img src="img/pasta.png" alt="Pasta Tornillo Mary" onerror="this.style.background='var(--gray-200)'">
+        </div>
+        <div class="empaque-info">
+          <div class="empaque-name es">Pasta Tornillo</div>
+          <div class="empaque-name en">Fusilli Pasta</div>
+          <p class="empaque-desc es">Aplicación en empaque transparente con franja roja superior. Logo centrado.</p>
+          <p class="empaque-desc en">Application on transparent packaging with red top band. Centered logo.</p>
+        </div>
+      </div>
+      <div class="empaque-card">
+        <div class="empaque-img">
+          <img src="img/harina.png" alt="Harina Mary" onerror="this.style.background='var(--gray-200)'">
+        </div>
+        <div class="empaque-info">
+          <div class="empaque-name es">Harina Mary</div>
+          <div class="empaque-name en">Mary Flour</div>
+          <p class="empaque-desc es">Franja Rojo Mary con logo fondo blanco en posición centro del empaque.</p>
+          <p class="empaque-desc en">Mary Red band with white background logo in the center position of the package.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HERO — Digital ══ -->
+<section class="apli-hero" id="digital-hero">
+
+  <!-- Left column: mobile mockup -->
+  <div class="apli-col apli-col-left">
+    <div class="apli-photo-solo">
+      <img src="img/intro5.png" alt="App móvil Mary" onerror="this.style.opacity='.06'">
+    </div>
+  </div>
+
+  <!-- Center column: red panel with title + diagram -->
+  <div class="apli-center">
+    <p class="apli-center-kicker es">03 · Aplicaciones de Marca</p>
+    <p class="apli-center-kicker en">03 · Brand Applications</p>
+    <h1 class="apli-center-title es"><em>La Marca</em>en Digital</h1>
+    <h1 class="apli-center-title en"><em>The Brand</em>in Digital</h1>
+
+    <!-- Margen diagram -->
+    <div class="apli-diagram">
+      <div class="apli-diag-arrow up"></div>
+      <div class="apli-diag-box">
+        <div class="apli-diag-logo">
+          <img src="img/logo.png" alt="Mary" onerror="this.style.opacity='.2'">
+        </div>
+      </div>
+      <div class="apli-diag-arrow down"></div>
+    </div>
+
+    <p class="apli-center-rule es">Simplemente usar el <strong>ROJO MARY</strong><br>y aplicar el margen de protección</p>
+    <p class="apli-center-rule en">Simply use <strong>MARY RED</strong><br>and apply the protection margin</p>
+  </div>
+
+  <!-- Right column: desktop mockup -->
+  <div class="apli-col apli-col-right">
+    <div class="apli-photo-solo">
+      <img src="img/intro4.png" alt="Sitio web Mary" onerror="this.style.opacity='.06'">
+    </div>
+  </div>
+
+</section>
+
+<!-- ══ DIGITAL ══ -->
+<section class="sec soft" id="digital">
+  <div class="inner">
+    <div class="kicker es">03 — Digital</div>
+    <div class="kicker en">03 — Digital</div>
+    <h2 class="sh rv es">La Marca en Digital</h2>
+    <h2 class="sh rv en">The Brand in Digital</h2>
+    <div class="digital-split rv d1">
+      <div class="digital-screens">
+        <div class="digital-screen ds-main">
+          <img src="img/intro5.png" alt="Sitio web Mary" onerror="this.style.background='var(--gray-200)'">
+        </div>
+        <div class="digital-screen ds-small">
+          <img src="img/intro4.png" alt="App móvil Mary" onerror="this.style.background='var(--gray-300)'">
+        </div>
+      </div>
+      <div class="digital-text">
+        <h4 class="es">Presencia digital</h4>
+        <h4 class="en">Digital presence</h4>
+        <p class="es">La marca Mary en digital usa la versión de logo fondo blanco con letras rojas en entornos claros. Para fondos oscuros, la versión outline.</p>
+        <p class="en">The Mary brand in digital uses the white background with red letters logo version in light environments. For dark backgrounds, the outline version.</p>
+        <p class="es">Simplemente aplicar el Rojo Mary y respetar el margen de protección en todas las piezas digitales.</p>
+        <p class="en">Simply apply Mary Red and respect the protection margin in all digital pieces.</p>
+        <div class="digital-rule es">Usar el <strong>ROJO MARY (#C60017)</strong> y aplicar el margen de protección en toda pieza digital.</div>
+        <div class="digital-rule en">Use <strong>MARY RED (#C60017)</strong> and apply the protection margin in all digital pieces.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HERO — Exteriores ══ -->
+<section class="apli-hero" id="exteriores-hero">
+
+  <!-- Left column: dark background totem -->
+  <div class="apli-col apli-col-left">
+    <div class="apli-photo-solo">
+      <img src="img/intro7.png" alt="Exterior fondo oscuro Mary" onerror="this.style.opacity='.06'">
+    </div>
+  </div>
+
+  <!-- Center column: red panel with title + diagram -->
+  <div class="apli-center">
+    <p class="apli-center-kicker es">03 · Aplicaciones de Marca</p>
+    <p class="apli-center-kicker en">03 · Brand Applications</p>
+
+    <h1 class="apli-center-title es"><em>La Marca</em>en Exteriores</h1>
+    <h1 class="apli-center-title en"><em>The Brand</em>Outdoors</h1>
+
+    <!-- Margen diagram -->
+    <div class="apli-diagram">
+      <div class="apli-diag-arrow up"></div>
+      <div class="apli-diag-box">
+        <div class="apli-diag-logo">
+          <img src="img/logo.png" alt="Mary" onerror="this.style.opacity='.2'">
+        </div>
+      </div>
+      <div class="apli-diag-arrow down"></div>
+    </div>
+
+    <p class="apli-center-rule es">Generar base con <strong>ROJO MARY</strong><br>y aplicar el margen de protección</p>
+    <p class="apli-center-rule en">Generate base with <strong>MARY RED</strong><br>and apply the protection margin</p>
+  </div>
+
+  <!-- Right column: light background totem -->
+  <div class="apli-col apli-col-right">
+    <div class="apli-photo-solo">
+      <img src="img/intro6.png" alt="Exterior fondo claro Mary" onerror="this.style.opacity='.06'">
+    </div>
+  </div>
+
+</section>
+
+<!-- ══ EXTERIORES ══ -->
+<section class="sec" id="exteriores">
+  <div class="inner">
+    <div class="kicker es">03.03 — Exteriores</div>
+    <div class="kicker en">03.03 — Outdoor</div>
+    <h2 class="sh rv es">La Marca en Exteriores</h2>
+    <h2 class="sh rv en">The Brand Outdoors</h2>
+    <p class="slead rv d1 es">Para aplicaciones exteriores se genera una base con Rojo Mary y se aplica el margen de protección. Sobre fondos oscuros se usa la versión fondo blanco.</p>
+    <p class="slead rv d1 en">For outdoor applications, a Mary Red base is generated and the protection margin is applied. On dark backgrounds, the white background version is used.</p>
+    <div class="exterior-grid rv d2">
+      <div class="ext-card">
+        <div class="ext-img">
+          <img src="img/intro7.png" alt="Exterior fondo oscuro" onerror="this.style.display='none'">
+        </div>
+        <div class="ext-overlay"></div>
+        <div class="ext-info">
+          <span class="ext-type es">Fondo Oscuro</span>
+          <span class="ext-type en">Dark Background</span>
+          <div class="ext-name es">Sobre Fondo Oscuro</div>
+          <div class="ext-name en">On Dark Background</div>
+        </div>
+      </div>
+      <div class="ext-card">
+        <div class="ext-img">
+          <img src="img/intro6.png" alt="Exterior fondo claro" onerror="this.style.display='none'">
+        </div>
+        <div class="ext-overlay"></div>
+        <div class="ext-info">
+          <span class="ext-type es">Fondo Claro</span>
+          <span class="ext-type en">Light Background</span>
+          <div class="ext-name es">Sobre Fondo Claro</div>
+          <div class="ext-name en">On Light Background</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MAPA DE APLICACIONES ══ -->
+<section class="mapa-hero" id="mapa-hero">
+  <div class="mapa-wrap">
+    <div class="mapa-table-scroll">
+      <table class="mapa-table">
+        <thead>
+          <tr>
+            <th class="mapa-cell-title" colspan="3" rowspan="2">
+              <span class="mapa-title es">MAPA <strong>DE APLICACIONES</strong></span>
+              <span class="mapa-title en">APPLICATION <strong>MAP</strong></span>
+            </th>
+            <th class="mapa-cell-versiones" colspan="6">
+              <span class="es">VERSIONES DE LOGOTIPO</span>
+              <span class="en">LOGO VERSIONS</span>
+            </th>
+          </tr>
+          <tr class="mapa-row-logos">
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-01.png" alt="Logo Mary"></div></th>
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-02.png" alt="Logo Mary"></div></th>
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-01.png" alt="Logo Mary"></div></th>
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-03.png" alt="Logo Mary"></div></th>
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-04.png" alt="Logo Mary"></div></th>
+            <th class="mapa-cell-logo"><div class="mapa-slot mapa-slot--logo"><img src="img/aplicaciones/MARY-03.png" alt="Logo Mary" style="filter:invert(1);"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mapa-cell-apli" rowspan="8">
+              <span class="es">APLICACIÓN</span>
+              <span class="en">APPLICATION</span>
+            </td>
+            <td class="mapa-cell-name"><span class="es">Fondo Blanco</span><span class="en">White Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo1.png" alt="Fondo Blanco"></div></td>
+            <td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo Corporativo</span><span class="en">Corporate Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><div class="swatch-solid" style="background:var(--red);"></div></div></td>
+            <td class="mapa-ok"></td><td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo Negro</span><span class="en">Black Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><div class="swatch-solid" style="background:#000;"></div></div></td>
+            <td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Escala de Grises</span><span class="en">Grayscale</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo2.png" alt="Escala de Grises"></div></td>
+            <td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-ok"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo de Cualquier Color</span><span class="en">Any Color Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo3.png" alt="Fondo de Cualquier Color"></div></td>
+            <td class="mapa-no"></td><td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo Fotográfico</span><span class="en">Photographic Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo4.png" alt="Fondo Fotográfico"></div></td>
+            <td class="mapa-ok"></td><td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo Fotográfico B/N</span><span class="en">B&amp;W Photo Background</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo5.png" alt="Fondo Fotográfico B/N"></div></td>
+            <td class="mapa-ok"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-ok"></td>
+          </tr>
+          <tr>
+            <td class="mapa-cell-name"><span class="es">Fondo Cartón Crudo</span><span class="en">Raw Cardboard</span></td>
+            <td class="mapa-cell-swatch"><div class="mapa-slot mapa-slot--swatch"><img src="img/aplicaciones/fondo6.png" alt="Fondo Cartón Crudo"></div></td>
+            <td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-no"></td><td class="mapa-ok"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="finner">
+    <div class="ftop">
+      <div>
+        <div class="fbname es">Manual de Marca — Mary</div>
+        <div class="fbname en">Brand Manual — Mary</div>
+        <p class="fbsub es">Repositorio oficial de la identidad de marca Mary, por Alimentos Mary C.A.</p>
+        <p class="fbsub en">Official brand identity repository for Mary by Alimentos Mary C.A.</p>
+      </div>
+      <div class="flinks">
+        <div class="fcol">
+          <div class="fcolt es">Aplicaciones</div>
+          <div class="fcolt en">Applications</div>
+          <a href="#empaques"   class="flink es">Empaques</a>          <a href="#empaques"   class="flink en">Packaging</a>
+          <a href="#digital"    class="flink es">Digital</a>            <a href="#digital"    class="flink en">Digital</a>
+          <a href="#exteriores" class="flink es">Exteriores</a>         <a href="#exteriores" class="flink en">Outdoor</a>
+          <a href="#mapa"       class="flink es">Mapa de Aplicaciones</a><a href="#mapa"      class="flink en">Application Map</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Identidad de Marca</div>
+          <div class="fcolt en">Brand Identity</div>
+          <a href="identidad.html#logo"       class="flink es">Logo</a>         <a href="identidad.html#logo"       class="flink en">Logo</a>
+          <a href="identidad.html#color"      class="flink es">Colores</a>      <a href="identidad.html#color"      class="flink en">Colors</a>
+          <a href="identidad.html#tipografias" class="flink es">Tipografías</a> <a href="identidad.html#tipografias" class="flink en">Typography</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Recursos</div>
+          <div class="fcolt en">Resources</div>
+          <a href="about.html"  class="flink es">Acerca de Mary</a>  <a href="about.html"  class="flink en">About Mary</a>
+          <a href="index.html"  class="flink es">Inicio</a>          <a href="index.html"  class="flink en">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <div class="fcopy">© 2025 <span>Alimentos Mary C.A.</span> <span class="es">Caracas, Venezuela.</span><span class="en">Caracas, Venezuela.</span></div>
+      <div class="flegal">
+        <a href="#" class="es">Política de Uso</a><a href="#" class="en">Usage Policy</a>
+        <a href="#" class="es">Marcas Registradas</a><a href="#" class="en">Trademarks</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

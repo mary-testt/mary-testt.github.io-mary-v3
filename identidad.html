@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Identidad de Marca — Mary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&family=Barlow+Condensed:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/ind.css">
+</head>
+<body class="lang-es">
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge" style="height:38px;">
+  </a>
+  <button class="nav-btn" id="menuBtn" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ MENU OVERLAY ══ -->
+<div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
+  <div class="menu-single-col">
+    <ul class="menu-list">
+      <li class="menu-item">
+        <a href="about.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Acerca de Mary</span>
+          <span class="menu-btn-title en">About Mary</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="index.html#activos" class="menu-title-link cl">
+          <span class="menu-btn-title es">Tono de Marca</span>
+          <span class="menu-btn-title en">Brand Tone</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="identidad.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Identidad de Marca</span>
+          <span class="menu-btn-title en">Brand Identity</span>
+        </a>
+      </li>
+      <li class="menu-item">
+        <a href="contact.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Contacto</span>
+          <span class="menu-btn-title en">Contact</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="menu-foot">
+    <div class="lang-row">
+      <button class="lang-btn act" id="btnEs">ES</button>
+      <button class="lang-btn" id="btnEn">EN</button>
+    </div>
+    <span class="menu-copy es">© 2025 Alimentos Mary C.A. — Todos los derechos reservados</span>
+    <span class="menu-copy en">© 2025 Alimentos Mary C.A. — All rights reserved</span>
+  </div>
+</div>
+
+<!-- ══ PAGE HERO ══ -->
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div>
+      <div class="page-hero-kicker es">2 — La Marca</div>
+      <div class="page-hero-kicker en">2 — The Brand</div>
+      <h1 class="page-hero-title es">Identidad<br>de Marca</h1>
+      <h1 class="page-hero-title en">Brand<br>Identity</h1>
+      <p class="page-hero-lead es">Guías completas para el uso correcto de cada elemento visual de la marca Mary.</p>
+      <p class="page-hero-lead en">Complete guides for the correct use of every visual element of the Mary brand.</p>
+    </div>
+    <div class="page-hero-toc" aria-label="Contenido">
+      <a href="#logo"         class="page-hero-toc-item"><span class="toc-item-num">2.1</span><span class="toc-item-name es">Logo</span><span class="toc-item-name en">Logo</span><span class="toc-item-arr">→</span></a>
+      <a href="#hexagono"     class="page-hero-toc-item"><span class="toc-item-num">2.2</span><span class="toc-item-name es">Hexágono</span><span class="toc-item-name en">Hexagon</span><span class="toc-item-arr">→</span></a>
+      <a href="#elementos"    class="page-hero-toc-item"><span class="toc-item-num">2.3</span><span class="toc-item-name es">Elementos</span><span class="toc-item-name en">Elements</span><span class="toc-item-arr">→</span></a>
+      <a href="#corporativo"  class="page-hero-toc-item"><span class="toc-item-num">2.4</span><span class="toc-item-name es">Mundo Corporativo</span><span class="toc-item-name en">Corporate World</span><span class="toc-item-arr">→</span></a>
+      <a href="#rotacion"     class="page-hero-toc-item"><span class="toc-item-num">2.5</span><span class="toc-item-name es">Rotación</span><span class="toc-item-name en">Rotation</span><span class="toc-item-arr">→</span></a>
+      <a href="#usos"         class="page-hero-toc-item"><span class="toc-item-num">2.6</span><span class="toc-item-name es">Usos Incorrectos</span><span class="toc-item-name en">Incorrect Uses</span><span class="toc-item-arr">→</span></a>
+      <a href="#nocorporativo" class="page-hero-toc-item"><span class="toc-item-num">2.7</span><span class="toc-item-name es">Mundo No Corporativo</span><span class="toc-item-name en">Non-Corporate World</span><span class="toc-item-arr">→</span></a>
+      <a href="#unatinta"     class="page-hero-toc-item"><span class="toc-item-num">2.8</span><span class="toc-item-name es">Aplicaciones a Una Tinta</span><span class="toc-item-name en">Single Ink</span><span class="toc-item-arr">→</span></a>
+      <a href="#margen"       class="page-hero-toc-item"><span class="toc-item-num">2.9</span><span class="toc-item-name es">Margen de Protección</span><span class="toc-item-name en">Clear Space</span><span class="toc-item-arr">→</span></a>
+      <a href="#tipografias"  class="page-hero-toc-item"><span class="toc-item-num">2.10</span><span class="toc-item-name es">Tipografías Complementarias</span><span class="toc-item-name en">Typography</span><span class="toc-item-arr">→</span></a>
+      <a href="#reduccion"    class="page-hero-toc-item"><span class="toc-item-num">2.11</span><span class="toc-item-name es">Reducción</span><span class="toc-item-name en">Minimum Size</span><span class="toc-item-arr">→</span></a>
+      <a href="#tagline"      class="page-hero-toc-item"><span class="toc-item-num">2.12</span><span class="toc-item-name es">Tagline</span><span class="toc-item-name en">Tagline</span><span class="toc-item-arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- ══ LOGO ══ -->
+<section class="sec" id="logo">
+  <div class="inner">
+    <div class="kicker es">2.1 — Logo</div>
+    <div class="kicker en">2.1 — Logo</div>
+    <h2 class="sh rv es">El logo</h2>
+    <h2 class="sh rv en">The logo</h2>
+    <p class="slead rv d1 es">El isologo Mary está compuesto por la wordmark dentro del contenedor hexagonal. La marca solo se usa horizontalmente. Existen dos versiones oficiales: fondo blanco con letras rojas, y versión outline para fondos oscuros.</p>
+    <p class="slead rv d1 en">The Mary logo consists of the wordmark within the hexagonal container. The brand is only used horizontally. There are two official versions: white background with red letters, and an outline version for dark backgrounds.</p>
+    <div class="lv-grid rv d2">
+      <div class="lv-card w">
+        <img class="lv-img" src="img/aplicaciones/MARY-01.png" alt="Mary - Principal" onerror="this.style.opacity='.3'">
+        <span class="lv-lbl dk es">Principal — Fondo Claro</span>
+        <span class="lv-lbl dk en">Primary — Light Background</span>
+      </div>
+      <div class="lv-card k">
+        <img class="lv-img" src="img/aplicaciones/MARY-02.png" alt="Mary - Outline" onerror="this.style.opacity='.3'">
+        <span class="lv-lbl lt es">Outline — Fondo Oscuro</span>
+        <span class="lv-lbl lt en">Outline — Dark Background</span>
+      </div>
+      <div class="lv-card r">
+        <img class="lv-img" src="img/aplicaciones/MARY-02.png" alt="Mary - Rojo" onerror="this.style.opacity='.3'">
+        <span class="lv-lbl lt es">Fondo Corporativo Rojo</span>
+        <span class="lv-lbl lt en">Corporate Red Background</span>
+      </div>
+      <div class="lv-card g">
+        <img class="lv-img" src="img/aplicaciones/MARY-01.png" alt="Mary - Gris" onerror="this.style.opacity='.3'">
+        <span class="lv-lbl dk es">Fondo Neutro</span>
+        <span class="lv-lbl dk en">Neutral Background</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HEXÁGONO ══ -->
+<section class="sec" id="hexagono">
+  <div class="inner">
+    <div class="kicker es">2.2 — El Hexágono</div>
+    <div class="kicker en">2.2 — The Hexagon</div>
+    <h2 class="sh rv es">La forma contenedora</h2>
+    <h2 class="sh rv en">The containing shape</h2>
+
+    <!-- Top split: diagram left, text right -->
+    <div class="hex-grid rv d1">
+      <div class="hex-vis">
+
+        <!-- Bloque 1: Logo -->
+        <div class="hex-img-block">
+          <img src="img/aplicaciones/MARY-01.png" alt="Logo Mary" class="hex-block-img" onerror="this.style.opacity='.2'">
+          <span class="hex-img-caption es">Isologo Mary — versión principal</span>
+          <span class="hex-img-caption en">Mary isologotype — primary version</span>
+        </div>
+
+        <!-- Bloque 2: Imagen de simetría -->
+        <div class="hex-img-block hex-img-block--diagram">
+          <img src="img/simetria.png" alt="Simetría del hexágono" class="hex-block-img"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="hex-img-caption es">Simetría bilateral en ejes A y B</span>
+          <span class="hex-img-caption en">Bilateral symmetry on axes A and B</span>
+          <p class="hex-img-note es">Seis (6) vértices redondeados para generar una forma única, también para hacer relación con el logotipo.</p>
+          <p class="hex-img-note en">Six (6) rounded vertices to generate a unique shape, also to relate to the logotype.</p>
+        </div>
+
+      </div>
+
+      <div class="hex-t">
+        <h4 class="es">EL HEXÁGONO</h4>
+        <h4 class="en">THE HEXAGON</h4>
+        <h5 style="font-size:14px;font-weight:700;color:var(--gray-800);margin-bottom:10px;margin-top:20px;" class="es">¿Cuál es su significado?</h5>
+        <h5 style="font-size:14px;font-weight:700;color:var(--gray-800);margin-bottom:10px;margin-top:20px;" class="en">What is its meaning?</h5>
+        <p class="es">El hexágono, en simbología, representa el perpetuo movimiento de la creación. Algo así como el camino que siguen los procesos permanentes de renovación a través de la transformación y el cambio.</p>
+        <p class="en">The hexagon, in symbolism, represents the perpetual movement of creation — the path followed by permanent renewal processes through transformation and change.</p>
+        <p class="es">El hexágono en diseño es sinónimo de sinergia, trabajo, sabiduría, unidad, perfección e inteligencia.</p>
+        <p class="en">In design, the hexagon is synonymous with synergy, work, wisdom, unity, perfection and intelligence.</p>
+        <p class="es">Llevamos el hexágono a una proporción que se adaptara perfectamente al logotipo, optimizando sus espacios para así garantizar que la marca, sea contundente en sus diferentes aplicaciones.</p>
+        <p class="en">We adapted the hexagon to a proportion that fits the logotype perfectly, optimizing its spaces to guarantee the brand is impactful in its different applications.</p>
+        <div class="hex-callout" style="margin-top:32px;">
+          <p class="es">Esta forma es única, diferenciadora y posee un alto poder de pregnancia.</p>
+          <p class="en">This shape is unique, differentiating and has a high power of visual recognition.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ELEMENTOS ══ -->
+<section class="sec soft" id="elementos">
+  <div class="inner">
+    <div class="kicker es">2.3 — Elementos</div>
+    <div class="kicker en">2.3 — Elements</div>
+
+    <!-- Split: image left, text+cards right -->
+    <div class="elem-split rv d2">
+      <!-- Left: carnet + 485 bg + PANTONE vertical -->
+      <div class="elem-img-wrap">
+        <span class="elem-pantone-vert">PANTONE</span>
+        <div class="elem-pantone-bg">485</div>
+        <img src="img/carnet.png" alt="Aplicación en carnet corporativo Mary" class="elem-carnet-img" onerror="this.style.opacity='.15'">
+      </div>
+
+      <!-- Right: color info -->
+      <div class="elem-color-info">
+        <h2 class="sh rv es" style="margin-bottom:12px;">Componentes de la marca</h2>
+        <h2 class="sh rv en" style="margin-bottom:12px;">Brand components</h2>
+        <p class="elem-color-p es" style="margin-bottom:28px;">La marca Mary está compuesta por dos elementos inseparables: el contenedor hexagonal y la wordmark. Ambos deben usarse juntos en todas las aplicaciones oficiales.</p>
+        <p class="elem-color-p en" style="margin-bottom:28px;">The Mary brand is made up of two inseparable elements: the hexagonal container and the wordmark. Both must be used together in all official applications.</p>
+        <p class="elem-color-p es">La guía de Pantone es la única referencia cromática internacional aceptada para la formulación de los colores de la marca.</p>
+        <p class="elem-color-p en">The Pantone guide is the only accepted international color reference for the formulation of brand colors.</p>
+        <p class="elem-color-bold es">El color es uno de los componentes más importantes de la identidad visual.</p>
+        <p class="elem-color-bold en">Color is one of the most important components of visual identity.</p>
+
+        <div class="color-values-table">
+          <div class="cvt-row">
+            <div class="cvt-col">
+              <div class="cvt-item"><span class="cvt-k">R</span><span class="cvt-sep">—</span><span class="cvt-v">218</span></div>
+              <div class="cvt-item"><span class="cvt-k">G</span><span class="cvt-sep">—</span><span class="cvt-v">43</span></div>
+              <div class="cvt-item"><span class="cvt-k">B</span><span class="cvt-sep">—</span><span class="cvt-v">31</span></div>
+            </div>
+            <div class="cvt-col">
+              <div class="cvt-item"><span class="cvt-k">C</span><span class="cvt-sep">—</span><span class="cvt-v">0</span></div>
+              <div class="cvt-item"><span class="cvt-k">M</span><span class="cvt-sep">—</span><span class="cvt-v">95</span></div>
+              <div class="cvt-item"><span class="cvt-k">Y</span><span class="cvt-sep">—</span><span class="cvt-v">100</span></div>
+              <div class="cvt-item"><span class="cvt-k">K</span><span class="cvt-sep">—</span><span class="cvt-v">0</span></div>
+            </div>
+            <div class="cvt-col cvt-col-right">
+              <p class="cvt-note es"><strong>Código de color para<br>aplicaciones en redes sociales</strong></p>
+              <p class="cvt-note en"><strong>Color code for<br>social media applications</strong></p>
+              <p class="cvt-hex">HEX/HTML <strong>DA2B1F</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="elem-color-quote">
+          <blockquote class="elem-color-quote-text es">Él contiene la mezcla perfecta para expresar los atributos de marca</blockquote>
+          <blockquote class="elem-color-quote-text en">It contains the perfect mixture to express the brand's attributes</blockquote>
+          <p class="elem-color-sub es"><strong style="color:var(--red)">El Rojo es el color con más nivel de pregnancia.</strong><br>Es estimulación, fuerza, es seducción cromática.</p>
+          <p class="elem-color-sub en"><strong style="color:var(--red)">The Red is the color with the highest level of recognition.</strong><br>It is stimulation, strength, chromatic seduction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MUNDO CORPORATIVO ══ -->
+<section class="sec soft" id="corporativo">
+  <div class="inner">
+    <div class="kicker es">2.4 — Mundo Corporativo</div>
+    <div class="kicker en">2.4 — Corporate World</div>
+    <h2 class="sh rv es">Mundo Corporativo</h2>
+    <h2 class="sh rv en">Corporate World</h2>
+    <p class="slead rv d1 es">Diferentes escenarios donde las únicas dos (2) versiones de la marca se aplican sobre colores corporativos.</p>
+    <p class="slead rv d1 en">Different scenarios where only the two (2) brand versions are applied on corporate colors.</p>
+    <p class="slead rv d1 es" style="margin-top:-32px;">Las únicas dos versiones aprobadas de la marca (fondo blanco con letras rojas, y fondo sólido) se aplican sobre los tres colores corporativos: Pantone 485, Blanco y Negro.</p>
+    <p class="slead rv d1 en" style="margin-top:-32px;">The only two approved brand versions (white background with red letters, and solid background) are applied over the three corporate colors: Pantone 485, White and Black.</p>
+
+    <!-- Matriz de colores (centrada, más grande) -->
+    <div class="rv d2">
+        <div class="cmg cmg-full">
+
+          <!-- Fila 1: Pantone 485 (rojo) -->
+          <div class="cmg-row">
+            <div class="cmg-label"><span>PANTONE 485</span></div>
+            <div class="cmg-cells">
+              <div class="cmg-cell cmg-bg-red">
+                <img src="img/aplicaciones/MARY-02.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-red cmg-x">
+                <img src="img/aplicaciones/MARY-07.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-red cmg-x">
+                <img src="img/aplicaciones/MARY-05.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-red cmg-x">
+                <img src="img/aplicaciones/MARY-08.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+            </div>
+          </div>
+
+          <!-- Fila 2: Blanco -->
+          <div class="cmg-row">
+            <div class="cmg-label"><span>BLANCO</span></div>
+            <div class="cmg-cells">
+              <div class="cmg-cell cmg-bg-white">
+                <img src="img/aplicaciones/MARY-01.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-white cmg-x">
+                <img src="img/aplicaciones/MARY-07.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-white cmg-x">
+                <img src="img/aplicaciones/MARY-05.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-white">
+                <img src="img/aplicaciones/MARY-04.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+            </div>
+          </div>
+
+          <!-- Fila 3: Negro -->
+          <div class="cmg-row">
+            <div class="cmg-label"><span>NEGRO</span></div>
+            <div class="cmg-cells">
+              <div class="cmg-cell cmg-bg-black">
+                <img src="img/aplicaciones/MARY-02.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-black">
+                <img src="img/aplicaciones/MARY-01.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-black">
+                <img src="img/aplicaciones/MARY-03.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+              <div class="cmg-cell cmg-bg-black cmg-x">
+                <img src="img/aplicaciones/MARY-09.png" alt="Logo Mary" class="cmg-logo">
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.cmg -->
+    </div>
+  </div><!-- /.inner -->
+</section>
+
+<!-- ══ ROTACIÓN ══ -->
+<section class="sec" id="rotacion">
+  <div class="inner">
+    <div class="kicker es">2.5 — La Rotación</div>
+    <div class="kicker en">2.5 — Rotation</div>
+    <div class="rotacion-split rv d1">
+      <div class="rotacion-visual">
+        <img src="img/aplicaciones/ROTACION.png" alt="Rotación del logo Mary — no permitida" style="width:100%;height:auto;display:block;" onerror="this.style.opacity='.1'">
+      </div>
+      <div class="rotacion-text">
+        <div class="rot-line"></div>
+        <div class="rot-body">
+          <h2 class="sh rv es" style="margin-bottom:16px;">La Rotación</h2>
+          <h2 class="sh rv en" style="margin-bottom:16px;">Rotation</h2>
+          <p class="rot-desc es">La marca sólo se podrá usar de manera horizontal.</p>
+          <p class="rot-desc en">The brand can only be used horizontally.</p>
+          <h3 class="rot-heading es">NO ESTÁ PERMITIDO<br>NINGÚN TIPO<br>DE ROTACIÓN</h3>
+          <h3 class="rot-heading en">NO TYPE OF<br>ROTATION<br>IS PERMITTED</h3>
+        </div>
+        <div class="rot-lines">
+          <div class="rot-line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ USOS INCORRECTOS ══ -->
+<section class="sec" id="usos">
+  <div class="inner">
+    <div class="kicker es">2.6 — Usos Incorrectos</div>
+    <div class="kicker en">2.6 — Incorrect Uses</div>
+    <h2 class="sh rv es">Qué evitar</h2>
+    <h2 class="sh rv en">What to avoid</h2>
+    <p class="slead rv d1 es">El buen uso de la marca impacta en la coherencia de la identidad visual. Los siguientes usos están estrictamente prohibidos.</p>
+    <p class="slead rv d1 en">Good brand usage impacts the coherence of visual identity. The following uses are strictly prohibited.</p>
+    <div class="usage-grid rv d2">
+      <div class="ucol do">
+        <div class="uhead"><span class="ubadge do">✓ Permitido</span></div>
+        <div class="uitem"><div class="uico do">✓</div><span class="es">Usar el logo a color sobre fondos blancos o muy claros.</span><span class="en">Use the color logo on white or very light backgrounds.</span></div>
+        <div class="uitem"><div class="uico do">✓</div><span class="es">Usar la versión outline sobre fondos oscuros o negros.</span><span class="en">Use the outline version on dark or black backgrounds.</span></div>
+        <div class="uitem"><div class="uico do">✓</div><span class="es">Usar siempre la marca de manera horizontal.</span><span class="en">Always use the brand horizontally.</span></div>
+        <div class="uitem"><div class="uico do">✓</div><span class="es">Escalar la marca proporcionalmente manteniendo el aspecto original.</span><span class="en">Scale the brand proportionally maintaining the original aspect.</span></div>
+        <div class="uitem"><div class="uico do">✓</div><span class="es">Partir siempre del archivo original electrónico aprobado en este manual.</span><span class="en">Always start from the approved original electronic file in this manual.</span></div>
+      </div>
+      <div class="ucol dont">
+        <div class="uhead"><span class="ubadge dont">✕ No Permitido</span></div>
+        <div class="uitem"><div class="uico dont">✕</div><span class="es">Nunca incluir elementos que intervengan el área de protección de la marca.</span><span class="en">Never include elements that interfere with the brand's protection area.</span></div>
+        <div class="uitem"><div class="uico dont">✕</div><span class="es">Nunca usar colores no autorizados por este manual en el logo.</span><span class="en">Never use colors not authorized by this manual in the logo.</span></div>
+        <div class="uitem"><div class="uico dont">✕</div><span class="es">Nunca distorsionar la marca ni alterar sus proporciones.</span><span class="en">Never distort the brand or alter its proportions.</span></div>
+        <div class="uitem"><div class="uico dont">✕</div><span class="es">Nunca sustituir o reconstruir la tipografía de la marca.</span><span class="en">Never substitute or reconstruct the brand's typography.</span></div>
+        <div class="uitem"><div class="uico dont">✕</div><span class="es">No está permitido ningún tipo de rotación. La marca es siempre horizontal.</span><span class="en">No type of rotation is permitted. The brand is always horizontal.</span></div>
+      </div>
+    </div>
+
+    <!-- Tabla de ejemplos incorrectos -->
+    <p class="usos-intro-txt rv es">En la gráfica se ejemplifican posibles usos incorrectos que deberán evitarse.</p>
+    <p class="usos-intro-txt rv en">The graphic illustrates possible incorrect uses that should be avoided.</p>
+
+    <div class="usos-tabla rv d1">
+
+      <!-- Fila 1 -->
+      <div class="ut-row">
+        <div class="ut-label"><span class="es">NO PERMITIDO</span><span class="en">NOT ALLOWED</span></div>
+        <div class="ut-cells">
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_1.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca se incluirá elementos o imágenes que intervengan el área de protección de la marca</p>
+            <p class="ut-desc en">Never include elements that interfere with the brand's protection area</p>
+          </div>
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_2.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca se utilizarán colores que no sean los determinados y autorizados por este manual</p>
+            <p class="ut-desc en">Never use colors not authorized by this manual</p>
+          </div>
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_3.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca recurrir a impresos o imágenes poco fieles como originales. Siempre se partirá del original electrónico aprobado en este manual</p>
+            <p class="ut-desc en">Never use low-quality printed versions. Always start from the approved original electronic file</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fila 2 -->
+      <div class="ut-row">
+        <div class="ut-label"><span class="es">NO PERMITIDO</span><span class="en">NOT ALLOWED</span></div>
+        <div class="ut-cells">
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_4.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca se distorsionará la marca</p>
+            <p class="ut-desc en">Never distort the brand</p>
+          </div>
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_5.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca se sustituirá o reconstruirá la tipografía de la marca</p>
+            <p class="ut-desc en">Never substitute or reconstruct the brand typography</p>
+          </div>
+          <div class="ut-cell">
+            <div class="ut-img-wrap">
+              <img src="img/aplicaciones/ERROR_DE_USO_6.png" alt="Uso incorrecto" class="ut-logo" onerror="this.style.opacity='.2'">
+            </div>
+            <p class="ut-desc es">Nunca se cambiará la estructura de la marca</p>
+            <p class="ut-desc en">Never alter the brand structure</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.usos-tabla -->
+  </div>
+</section>
+
+<!-- ══ MUNDO NO CORPORATIVO ══ -->
+<section class="sec soft" id="nocorporativo">
+  <div class="inner">
+    <div class="kicker es" style="margin:15px;">2.7 — Mundo No Corporativo</div>
+    <div class="kicker en" style="margin:15px;">2.7 — Non-Corporate World</div>
+    <h2 class="sh rv es" style="margin:8px;">Mundo No Corporativo</h2>
+    <h2 class="sh rv en" style="margin:8px;">Non-Corporate World</h2>
+    <p class="slead rv d1 es">Diferentes escenarios donde sólo la versión fondo blanco con letras rojas de la marca se aplica sobre colores NO corporativos.</p>
+    <p class="slead rv d1 en">Different scenarios where only the white background with red letters version is applied on NON-corporate colors.</p>
+
+    <!-- Carrusel auto-scroll -->
+    <div class="nocorp-carousel-wrap rv d1">
+      <div class="nocorp-car-label">
+        <span class="es">COLORES NO CORPORATIVOS</span>
+        <span class="en">NON-CORPORATE COLORS</span>
+      </div>
+      <div class="nocorp-carousel-viewport">
+        <div class="nocorp-carousel-track">
+          <!-- Set 1 -->
+          <div class="nocorp-slide"><img src="img/aplicaciones/USO_SOBRE_COLOR.png" alt="Correcto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_1.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_2.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_3.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_4.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <!-- Set 2 (duplicado para bucle continuo) -->
+          <div class="nocorp-slide"><img src="img/aplicaciones/USO_SOBRE_COLOR.png" alt="Correcto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_1.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_2.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_3.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+          <div class="nocorp-slide nocorp-x"><img src="img/aplicaciones/ERROR_USO_SOBRE_COLOR_4.png" alt="Incorrecto" class="nocorp-img" onerror="this.style.opacity='.1'"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dos bloques de texto -->
+    <div class="nocorp-info rv d2">
+      <div class="nocorp-info-block">
+        <div class="nocorp-info-icon">✓</div>
+        <p class="es">La única versión de la marca que debe utilizarse cuando se va a aplicar sobre cualquier color y/o textura no corporativa.</p>
+        <p class="en">The only version of the brand to be used when applied on any non-corporate color and/or texture.</p>
+      </div>
+      <div class="nocorp-info-block nocorp-info-dont">
+        <div class="nocorp-info-icon dont">✕</div>
+        <p class="es">Las demás versiones de la marca no podrán utilizarse sobre ningún color que no sea los corporativos.</p>
+        <p class="en">Other brand versions cannot be used on any color other than the corporate ones.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ APLICACIONES A UNA TINTA ══ -->
+<section class="sec" id="unatinta">
+  <div class="unatinta-layout rv">
+
+    <!-- Columna izquierda: texto -->
+    <div class="unatinta-left">
+      <div class="kicker es">2.8 — Aplicaciones a Una Tinta</div>
+      <div class="kicker en">2.8 — Single Ink Applications</div>
+      <h2 class="unatinta-heading es">APLICACIÓN<br><strong>A UNA TINTA</strong></h2>
+      <h2 class="unatinta-heading en">SINGLE<br><strong>INK APPLICATION</strong></h2>
+      <p class="unatinta-desc es">A pesar de que la marca posee dos versiones a una tinta, esta versión en negro es la que debe usarse para todo lo que son cajas de cartón crudo.</p>
+      <p class="unatinta-desc en">Although the brand has two single-ink versions, the black version is the one that should be used for all corrugated cardboard boxes.</p>
+      <p class="unatinta-callout es"><strong>Para aplicaciones sobre cajas de cartón crudo</strong></p>
+      <p class="unatinta-callout en"><strong>For applications on corrugated cardboard boxes</strong></p>
+    </div>
+
+    <!-- Imágenes pegadas lado a lado -->
+    <div class="unatinta-images">
+      <img src="img/aplicaciones/TINTA_1.png" alt="Aplicación una tinta — cartón crudo" class="unatinta-img" onerror="this.style.opacity='.1'">
+      <img src="img/aplicaciones/TINTA_3.png" alt="Cajas Mary" class="unatinta-img" onerror="this.style.opacity='.1'">
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ MARGEN DE PROTECCIÓN ══ -->
+<section class="sec soft" id="margen">
+  <div class="inner">
+    <div class="kicker es">2.9 — Margen de Protección</div>
+    <div class="kicker en">2.9 — Clear Space</div>
+
+    <!-- Fila superior: título | diagrama | descripción -->
+    <div class="margen-top rv d1">
+      <div class="margen-title-col">
+        <h2 class="margen-title es">MARGEN DE<strong>PROTECCIÓN</strong></h2>
+        <h2 class="margen-title en">CLEAR<strong>SPACE</strong></h2>
+      </div>
+      <div class="margen-diagram-col">
+        <img src="img/aplicaciones/AREA_DE_PROTECCIÓN.png" alt="Área de protección del logo Mary" class="margen-diagram-img" onerror="this.style.opacity='.1'">
+      </div>
+      <div class="margen-desc-col">
+        <p class="es">Margen que ningún elemento o borde de formato podrán traspasar, para así asegurar la perfecta legibilidad de la marca.</p>
+        <p class="en">A margin that no element or format border may cross, ensuring perfect brand legibility.</p>
+      </div>
+    </div>
+
+    <!-- Fila inferior: 3 ejemplos -->
+    <div class="margen-examples rv d2">
+
+      <div class="margen-ex-card">
+        <div class="margen-ex-header es">EJEMPLO BORDE DEL FORMATO</div>
+        <div class="margen-ex-header en">FORMAT BORDER EXAMPLE</div>
+        <div class="margen-ex-img-wrap">
+          <img src="img/aplicaciones/USO_AREA_DE_PROTECCIÓN_1.png" alt="Ejemplo borde del formato" class="margen-ex-img" onerror="this.style.opacity='.1'">
+        </div>
+        <p class="margen-ex-desc es">La marca está muy cerca del borde, por lo que parte del margen de protección se sale del formato.</p>
+        <p class="margen-ex-desc en">The brand is too close to the edge, causing the protection margin to fall outside the format.</p>
+      </div>
+
+      <div class="margen-ex-card">
+        <div class="margen-ex-header es">EJEMPLO ELEMENTO</div>
+        <div class="margen-ex-header en">ELEMENT EXAMPLE</div>
+        <div class="margen-ex-img-wrap">
+          <img src="img/aplicaciones/USO_AREA_DE_PROTECCIÓN_2.png" alt="Ejemplo elemento" class="margen-ex-img" onerror="this.style.opacity='.1'">
+        </div>
+        <p class="margen-ex-desc es">Un elemento traspasó el margen de protección de la marca.</p>
+        <p class="margen-ex-desc en">An element crossed the brand's protection margin.</p>
+      </div>
+
+      <div class="margen-ex-card">
+        <div class="margen-ex-header es">EJEMPLO ELEMENTO</div>
+        <div class="margen-ex-header en">ELEMENT EXAMPLE</div>
+        <div class="margen-ex-img-wrap">
+          <img src="img/aplicaciones/USO_AREA_DE_PROTECCIÓN_3.png" alt="Ejemplo elemento" class="margen-ex-img" onerror="this.style.opacity='.1'">
+        </div>
+        <p class="margen-ex-desc es">Un elemento traspasó el margen de protección de la marca.</p>
+        <p class="margen-ex-desc en">An element crossed the brand's protection margin.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ TIPOGRAFÍAS ══ -->
+<section class="sec soft" id="tipografias">
+  <div class="inner">
+    <div class="kicker es">2.10 — Tipografías Complementarias</div>
+    <div class="kicker en">2.10 — Complementary Typefaces</div>
+    <h2 class="sh rv es">Sistema tipográfico</h2>
+    <h2 class="sh rv en">Typography system</h2>
+    <p class="slead rv d1 es">Las tipografías complementarias transmiten la esencia de la marca: elegancia, simplicidad y modernidad. Se usan exclusivamente en las comunicaciones de marca.</p>
+    <p class="slead rv d1 en">The complementary typefaces convey the brand's essence: elegance, simplicity and modernity. They are used exclusively in brand communications.</p>
+    <div class="type-grid rv d2">
+      <div class="tcard">
+        <div class="tprev"><div><div style="font-family:'Montserrat',sans-serif;font-weight:900;font-size:56px;line-height:1;color:#1a1a1a">Aa</div><div style="font-family:'Montserrat',sans-serif;font-weight:300;font-size:14px;color:#666;margin-top:8px;letter-spacing:.1em">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div><div style="font-family:'Montserrat',sans-serif;font-weight:300;font-size:14px;color:#666">abcdefghijklmnopqrstuvwxyz 0123456789</div></div></div>
+        <div class="tinfo"><div class="tname">Montserrat</div><div class="trole es">Títulos y Subtítulos</div><div class="trole en">Headings & Subheadings</div><p class="tdesc es">Gran variedad de pesos que da dinamismo a las comunicaciones. Transmite elegancia, simplicidad y modernidad.</p><p class="tdesc en">Wide variety of weights giving dynamism to communications. Conveys elegance, simplicity and modernity.</p><div class="tweights"><span class="twt">Light</span><span class="twt">Medium</span><span class="twt">Bold</span><span class="twt">Black</span><span class="twt">ExtraBold</span></div></div>
+      </div>
+      <div class="tcard">
+        <div class="tprev"><div><div style="font-family:'Frutiger LT',Georgia,serif;font-weight:900;font-size:56px;line-height:1;color:#1a1a1a">Aa</div><div style="font-family:'Frutiger LT',Georgia,serif;font-size:14px;color:#666;margin-top:8px;letter-spacing:.05em">ABCDEFGHIJKLMNOPQRSTUVWXYZ</div><div style="font-family:'Frutiger LT',Georgia,serif;font-size:14px;color:#666">abcdefghijklmnopqrstuvwxyz 0123456789</div></div></div>
+        <div class="tinfo"><div class="tname">Frutiger LT</div><div class="trole es">Títulos y Bloques de Texto</div><div class="trole en">Headings & Body Text</div><p class="tdesc es">Seleccionada para acompañar a la Montserrat. Disponible en Bold 67 y Black 77 para distintos niveles de jerarquía.</p><p class="tdesc en">Selected to accompany Montserrat. Available in Bold 67 and Black 77 for different hierarchy levels.</p><div class="tweights"><span class="twt">Bold 67</span><span class="twt">Black 77</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REDUCCIÓN ══ -->
+<section class="sec" id="reduccion">
+  <div class="inner">
+    <div class="kicker es">2.11 — La Reducción</div>
+    <div class="kicker en">2.11 — Minimum Size</div>
+    <h2 class="sh rv es">La Reducción</h2>
+    <h2 class="sh rv en">Minimum Size</h2>
+    <p class="slead rv d1 es">2 cm de ancho es la reducción mínima a la que se puede llevar la marca para poder así garantizar su clara lectura.</p>
+    <p class="slead rv d1 en">2 cm wide is the minimum reduction the brand can be taken to in order to guarantee clear legibility.</p>
+    <div class="rv d2" style="text-align:center;">
+      <img src="img/aplicaciones/reduccion.png" alt="Reducción mínima del logo Mary" style="max-width:80%;height:auto;" onerror="this.style.opacity='.1'">
+    </div>
+  </div>
+</section>
+
+<!-- ══ TAGLINE ══ -->
+<section class="sec" id="tagline">
+  <div class="inner">
+    <div class="kicker es">2.12 — El Tagline</div>
+    <div class="kicker en">2.12 — The Tagline</div>
+
+    <div class="tgl-grid rv d1">
+
+      <!-- Columna izquierda: diagramas con tagline aplicado -->
+      <div class="tgl-logos">
+
+        <div class="tgl-logo-block">
+          <img src="img/aplicaciones/TAGLINE.png" alt="Posición del tagline en el isologo Mary" class="tgl-img" onerror="this.style.opacity='.1'">
+        </div>
+
+        <div class="tgl-logo-block">
+          <img src="img/aplicaciones/USO_TAGLINE.png" alt="Aplicación del tagline Mary" class="tgl-img" onerror="this.style.opacity='.1'">
+        </div>
+
+      </div>
+
+      <!-- Columna derecha: descripción + muestra tipográfica Malvie -->
+      <div class="tgl-info rv d2">
+
+        <div class="tgl-desc">
+          <h2 class="tgl-title es">EL <strong>TAGLINE</strong></h2>
+          <h2 class="tgl-title en">THE <strong>TAGLINE</strong></h2>
+          <p class="tgl-p es">El tagline acompaña al logo de <strong>Mary</strong> para comunicar en una frase la promesa de la marca. En el diagrama se especifica la única posición permitida para la aplicación del <em>tagline</em>.</p>
+          <p class="tgl-p en">The tagline accompanies the <strong>Mary</strong> logo to communicate the brand promise in one phrase. The diagram specifies the only permitted position for the <em>tagline</em> application.</p>
+          <p class="tgl-p es">Este debe ser usado en todas las piezas promocionales y publicitarias de medios masivos, como por ejemplo en los cierres de comerciales de TV.</p>
+          <p class="tgl-p en">It must be used in all promotional and advertising materials for mass media, for example in TV commercial closings.</p>
+          <p class="tgl-p es">La tipografía seleccionada para el tagline es la <strong>Malvie</strong>, la cual, recopila todos los atributos de la marca además de balancearse perfectamente junto al isologo.</p>
+          <p class="tgl-p en">The typeface selected for the tagline is <strong>Malvie</strong>, which captures all brand attributes while balancing perfectly alongside the isologotype.</p>
+        </div>
+
+        <div class="tgl-font">
+          <p class="tgl-font-name">Malvie</p>
+          <p class="tgl-font-chars">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ</p>
+          <p class="tgl-font-chars">abcdefghijklmnñopqrstuvwxyz</p>
+          <p class="tgl-font-chars">1234567890</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA — APLICACIONES DE MARCA ══ -->
+<section class="apli-cta" id="cta-aplicaciones">
+  <div class="apli-cta-inner">
+    <div class="kicker-center rv es">03 — Aplicaciones de Marca</div>
+    <div class="kicker-center rv en">03 — Brand Applications</div>
+    <h2 class="apli-cta-h rv es">Aplicaciones<br>de Marca</h2>
+    <h2 class="apli-cta-h rv en">Brand<br>Applications</h2>
+    <p class="apli-cta-sub rv d1 es">Descubre cómo la marca Mary se aplica en empaques, digital, exteriores y más.</p>
+    <p class="apli-cta-sub rv d1 en">Discover how the Mary brand is applied in packaging, digital, outdoor and more.</p>
+    <div class="apli-cta-action rv d2">
+      <a href="aplicaciones.html" class="apli-cta-btn">
+        <span class="es">Ver Aplicaciones de Marca</span>
+        <span class="en">View Brand Applications</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <p class="apli-cta-note es">Empaques · Digital · Exteriores · Mapa de Aplicaciones</p>
+      <p class="apli-cta-note en">Packaging · Digital · Outdoor · Application Map</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="finner">
+    <div class="ftop">
+      <div>
+        <div class="fbname es">Manual de Marca — Mary</div>
+        <div class="fbname en">Brand Manual — Mary</div>
+        <p class="fbsub es">Repositorio oficial de la identidad de marca Mary, por Alimentos Mary C.A.</p>
+        <p class="fbsub en">Official brand identity repository for Mary by Alimentos Mary C.A.</p>
+      </div>
+      <div class="flinks">
+        <div class="fcol">
+          <div class="fcolt es">Identidad de Marca</div>
+          <div class="fcolt en">Brand Identity</div>
+          <a href="#logo"          class="flink es">Logo</a>                      <a href="#logo"          class="flink en">Logo</a>
+          <a href="#hexagono"      class="flink es">Hexágono</a>                  <a href="#hexagono"      class="flink en">Hexagon</a>
+          <a href="#elementos"     class="flink es">Elementos</a>                 <a href="#elementos"     class="flink en">Elements</a>
+          <a href="#corporativo"   class="flink es">Mundo Corporativo</a>         <a href="#corporativo"   class="flink en">Corporate World</a>
+          <a href="#rotacion"      class="flink es">Rotación</a>                  <a href="#rotacion"      class="flink en">Rotation</a>
+          <a href="#usos"          class="flink es">Usos Incorrectos</a>          <a href="#usos"          class="flink en">Incorrect Uses</a>
+          <a href="#nocorporativo" class="flink es">Mundo No Corporativo</a>      <a href="#nocorporativo" class="flink en">Non-Corporate</a>
+          <a href="#unatinta"      class="flink es">Aplicaciones a Una Tinta</a>  <a href="#unatinta"      class="flink en">Single Ink</a>
+          <a href="#margen"        class="flink es">Margen de Protección</a>      <a href="#margen"        class="flink en">Clear Space</a>
+          <a href="#tipografias"   class="flink es">Tipografías</a>               <a href="#tipografias"   class="flink en">Typography</a>
+          <a href="#reduccion"     class="flink es">Reducción</a>                 <a href="#reduccion"     class="flink en">Minimum Size</a>
+          <a href="#tagline"       class="flink es">Tagline</a>                   <a href="#tagline"       class="flink en">Tagline</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Acerca de Mary</div>
+          <div class="fcolt en">About Mary</div>
+          <a href="about.html#intro"          class="flink es">Introducción</a>    <a href="about.html#intro"          class="flink en">Introduction</a>
+          <a href="about.html#atributos-visual" class="flink es">Atributos</a>     <a href="about.html#atributos-visual" class="flink en">Attributes</a>
+          <a href="about.html#esencia-marca"  class="flink es">Esencia de Marca</a><a href="about.html#esencia-marca"  class="flink en">Brand Essence</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Recursos</div>
+          <div class="fcolt en">Resources</div>
+          <a href="index.html#activos"   class="flink es">Activos</a>    <a href="index.html#activos"   class="flink en">Assets</a>
+          <a href="index.html"           class="flink es">Inicio</a>     <a href="index.html"           class="flink en">Home</a>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <div class="fcopy">© 2025 <span>Alimentos Mary C.A.</span> <span class="es">Caracas, Venezuela.</span><span class="en">Caracas, Venezuela.</span></div>
+      <div class="flegal">
+        <a href="#" class="es">Política de Uso</a><a href="#" class="en">Usage Policy</a>
+        <a href="#" class="es">Marcas Registradas</a><a href="#" class="en">Trademarks</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+
+</html>

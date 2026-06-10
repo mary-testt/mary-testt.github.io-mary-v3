@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Marca — Mary</title>
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400&family=Barlow+Condensed:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="lang-es">
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <!-- Inline SVG badge matching Mary logo shape -->
+    <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge" style="height: 38px;">
+      <path d="M55 3C55 3,107 13,107 33C107 53,55 63,55 63C55 63,3 53,3 33C3 13,55 3,55 3Z" fill="white" stroke="#C60017" stroke-width="2.2" rx="8"/>
+    </svg>
+  </a>
+  <button class="nav-btn" id="menuBtn" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ MENU OVERLAY ══ -->
+<div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
+
+  <div class="menu-single-col">
+    <ul class="menu-list">
+
+      <li class="menu-item">
+        <a href="about.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Acerca de Mary</span>
+          <span class="menu-btn-title en">About Mary</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+        <a href="index.html#activos" class="menu-title-link cl">
+          <span class="menu-btn-title es">Tono de Marca</span>
+          <span class="menu-btn-title en">Brand Tone</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+        <a href="identidad.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Identidad de Marca</span>
+          <span class="menu-btn-title en">Brand Identity</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+        <a href="contact.html" class="menu-title-link cl">
+          <span class="menu-btn-title es">Contacto</span>
+          <span class="menu-btn-title en">Contact</span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+
+  <div class="menu-foot">
+    <div class="lang-row">
+      <button class="lang-btn act" id="btnEs">ES</button>
+      <button class="lang-btn" id="btnEn">EN</button>
+    </div>
+    <span class="menu-copy es">© 2025 Alimentos Mary C.A. — Todos los derechos reservados</span>
+    <span class="menu-copy en">© 2025 Alimentos Mary C.A. — All rights reserved</span>
+  </div>
+
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="home">
+  <div class="hero-body">
+    <div class="hero-sup">
+      <div class="hero-sup-line"></div>
+      <span class="hero-sup-text es">Manual de Marca</span>
+      <span class="hero-sup-text en">Brand Manual</span>
+      <div class="hero-sup-line"></div>
+    </div>
+
+    <img
+      class="hero-logo"
+      src="/mnt/user-data/uploads/LOGO_MARY-08.png"
+      alt="Mary"
+      onerror="this.style.display='none';document.getElementById('hsvg').style.display='block'"
+    />
+    <img id="hsvg" src="img/logo.png" alt="Logo Grande Mary" style="display:none; width:min(460px,72vw); height:auto;">
+
+    <p class="hero-tagline es"><em>Mary</em> te inspira</p>
+    <p class="hero-tagline en"><em>Mary</em> inspires you</p>
+  </div>
+  <div class="hero-scroll">
+    <span class="hero-scroll-txt es">Explorar</span>
+    <span class="hero-scroll-txt en">Explore</span>
+    <div class="hero-scroll-bar"></div>
+  </div>
+</section>
+
+<!-- ══ SPLIT INTRO — "Mary te inspira" ══ -->
+<section class="split-intro" id="split-intro">
+  <div class="split-intro-inner">
+    <div class="split-intro-left rv">
+      <h2 class="split-intro-h es">Nuestra marca está<br>construida sobre<br>nuestra historia.</h2>
+      <h2 class="split-intro-h en">Our brand is built<br>on our history and<br>our future.</h2>
+    </div>
+    <div class="split-intro-right rv d1">
+      <p class="split-intro-body es">Todo comienza aquí. Esta guía es tu recurso principal para comprender y utilizar correctamente los activos visuales de la marca Mary, ayudándote a gestionarla de forma responsable.</p>
+      <p class="split-intro-body en">It all starts here. This guide is your main resource for understanding and correctly using Mary's visual brand assets, helping you manage the brand responsibly.</p>
+      <a href="about.html" class="split-intro-btn es">Acerca de Mary</a>
+      <a href="about.html" class="split-intro-btn en">About Mary</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TAGLINE CARD — "Mary te inspira" ══ -->
+<section class="tagline-band" id="tagline-band">
+  <div class="tagline-band-card rv">
+    <div class="tagline-band-text">
+      <span class="tagline-band-h es">Mary <em>te inspira.</em></span>
+      <span class="tagline-band-h en">Mary <em>inspires you.</em></span>
+    </div>
+    <p class="tagline-band-sub es">Así como nuestra historia nos dio forma, nuestra misión es inspirar a quienes nos rodean. La marca es el vehículo de esa inspiración.</p>
+    <p class="tagline-band-sub en">Just as our history shaped us, our mission is to inspire those around us. The brand is the vehicle for that inspiration.</p>
+    <a href="about.html" class="tagline-band-btn es">Acerca de Mary</a>
+    <a href="about.html" class="tagline-band-btn en">About Mary</a>
+  </div>
+</section>
+
+<!-- ══ ASSET CAROUSEL ══ -->
+<section class="asset-carousel-sec" id="activos">
+  <div class="asset-carousel-header">
+    <div>
+      <h2 class="asset-carousel-title rv es">Explora los activos</h2>
+      <h2 class="asset-carousel-title rv en">Explore our assets</h2>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-arrow" id="carouselPrev" aria-label="Anterior">&#8249;</button>
+      <button class="carousel-arrow" id="carouselNext" aria-label="Siguiente">&#8250;</button>
+    </div>
+  </div>
+
+  <div class="carousel-track-wrap">
+    <div class="carousel-track" id="carouselTrack">
+
+      <!-- 01 Spark -->
+      <a href="identidad.html#logo" class="ac-card ac-red">
+        <span class="ac-label">Spark</span>
+        <div class="ac-preview ac-preview-spark">
+          <img src="img/mary.png" alt="Logo de Spark" class="ac-preview-img">
+        </div>
+      </a>
+
+      <!-- 02 Wordmark -->
+      <a href="identidad.html#logo" class="ac-card ac-white">
+        <span class="ac-label dark">Wordmark</span>
+        <div class="ac-preview">
+          <img src="img/mary.png" alt="Logo de Spark" class="ac-preview-img">
+        </div>
+      </a>
+
+      <!-- 03 Color -->
+      <a href="identidad.html#color" class="ac-card ac-color-card">
+        <span class="ac-label">Color</span>
+        <div class="ac-preview ac-preview-color">
+          <div class="ac-color-top"></div>
+          <div class="ac-color-mid"></div>
+          <div class="ac-color-bot"></div>
+        </div>
+      </a>
+
+      <!-- 04 Type -->
+      <a href="identidad.html#tipografias" class="ac-card ac-white">
+        <span class="ac-label dark">Type</span>
+        <div class="ac-preview ac-preview-type">
+          <div class="ac-type-block">
+            <span class="ac-type-big">Aa</span>
+            <span class="ac-type-small">Frutiger LT<br>Montserrat</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 05 Layouts -->
+      <a href="identidad.html#elementos" class="ac-card ac-dark">
+        <span class="ac-label">Layouts</span>
+        <div class="ac-preview ac-preview-layout">
+          <div class="ac-layout-grid">
+            <div class="ac-layout-block ac-lb-tall"></div>
+            <div class="ac-layout-col">
+              <div class="ac-layout-block ac-lb-sq"></div>
+              <div class="ac-layout-block ac-lb-sq"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <!-- 06 Brand OS -->
+      <a href="identidad.html" class="ac-card ac-red">
+        <span class="ac-label">Brand OS</span>
+        <div class="ac-preview">
+          <div class="ac-brand-os">
+            <div class="ac-os-ring ac-os-ring-1"></div>
+            <div class="ac-os-ring ac-os-ring-2"></div>
+            <div class="ac-os-ring ac-os-ring-3"></div>
+            <span class="ac-os-letter">M</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 07 Voice -->
+      <a href="about.html#esencia-marca" class="ac-card ac-white">
+        <span class="ac-label dark">Voice</span>
+        <div class="ac-preview ac-preview-voice">
+          <span class="ac-voice-text">Mary<br><em>te inspira</em></span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="finner">
+    <div class="ftop">
+      <div>
+        <div class="fbname es">Manual de Marca — Mary</div>
+        <div class="fbname en">Brand Manual — Mary</div>
+        <p class="fbsub es">Repositorio oficial de la identidad de marca Mary, por Alimentos Mary C.A.</p>
+        <p class="fbsub en">Official brand identity repository for Mary by Alimentos Mary C.A.</p>
+      </div>
+      <div class="flinks">
+        <div class="fcol">
+          <div class="fcolt es">La Marca</div>
+          <div class="fcolt en">The Brand</div>
+          <a href="identidad.html#logo"        class="flink es">Logo</a>        <a href="identidad.html#logo"        class="flink en">Logo</a>
+          <a href="identidad.html#hexagono"    class="flink es">Hexágono</a>    <a href="identidad.html#hexagono"    class="flink en">Hexagon</a>
+          <a href="identidad.html#color"       class="flink es">Colores</a>     <a href="identidad.html#color"       class="flink en">Colors</a>
+          <a href="identidad.html#tipografias" class="flink es">Tipografías</a> <a href="identidad.html#tipografias" class="flink en">Typography</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Acerca de Mary</div>
+          <div class="fcolt en">About Mary</div>
+          <a href="about.html#intro" class="flink es">Introducción</a><a href="about.html#intro" class="flink en">Introduction</a>
+          <a href="about.html#atributos-visual" class="flink es">Atributos</a><a href="about.html#atributos-visual" class="flink en">Attributes</a>
+          <a href="about.html#esencia-marca" class="flink es">Esencia</a><a href="about.html#esencia-marca" class="flink en">Essence</a>
+        </div>
+        <div class="fcol">
+          <div class="fcolt es">Recursos</div>
+          <div class="fcolt en">Resources</div>
+          <a href="identidad.html#descargas" class="flink es">Descargas</a><a href="identidad.html#descargas" class="flink en">Downloads</a>
+          <a href="identidad.html#usos" class="flink es">Usos Correctos</a><a href="identidad.html#usos" class="flink en">Correct Uses</a>
+        </div>
+      </div>
+    </div>
+    <div class="fbot">
+      <div class="fcopy">© 2025 <span>Alimentos Mary C.A.</span> <span class="es">Caracas, Venezuela.</span><span class="en">Caracas, Venezuela.</span></div>
+      <div class="flegal">
+        <a href="#" class="es">Política de Uso</a><a href="#" class="en">Usage Policy</a>
+        <a href="#" class="es">Marcas Registradas</a><a href="#" class="en">Trademarks</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
