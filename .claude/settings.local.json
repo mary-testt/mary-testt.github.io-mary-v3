@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(dir \"c:\\\\Users\\\\jrangel\\\\Downloads\\\\Mary v3\\\\img\" /b)",
-      "Bash(dir \"c:\\\\Users\\\\jrangel\\\\Downloads\\\\Mary v3\\\\img\\\\aplicaciones\" /b)"
-    ]
-  }
-}
