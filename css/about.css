@@ -40,7 +40,7 @@ body { background: var(--white); }
   display: block;
 }
 .page-hero-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(52px, 8vw, 112px);
   font-weight: 900;
   color: var(--white);
@@ -66,7 +66,7 @@ body { background: var(--white); }
   margin-bottom: 72px;
 }
 .about-txt h3 {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 26px;
   font-weight: 700;
   text-transform: uppercase;
@@ -92,7 +92,7 @@ body { background: var(--white); }
   gap: 16px;
 }
 .esencia-q {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 38px;
   font-weight: 900;
   line-height: 1;
@@ -140,7 +140,7 @@ body { background: var(--white); }
 .atrib-body-txt strong { font-weight: 700; color: var(--gray-800); }
 .atrib-label-block { display: flex; flex-direction: column; gap: 10px; }
 .atrib-label {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 13px;
   font-weight: 900;
   letter-spacing: .06em;
@@ -196,7 +196,7 @@ body { background: var(--white); }
 }
 .esencia-sec-label strong { font-weight: 700; color: var(--gray-800); }
 .esencia-sec-h {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 13px;
   font-weight: 900;
   letter-spacing: .14em;
@@ -217,7 +217,7 @@ body { background: var(--white); }
 .esencia-por-eso { font-size: 14px; font-weight: 300; color: var(--gray-400); margin-bottom: 16px; letter-spacing: .02em; }
 .esencia-big-tag { display: flex; align-items: baseline; gap: 12px; line-height: 1; }
 .ebt-bold {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-weight: 900;
   font-size: clamp(48px, 7vw, 96px);
   color: var(--gray-800);
@@ -253,7 +253,7 @@ body { background: var(--white); }
   padding: 80px 48px 60px;
 }
 .bf-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(52px, 9vw, 120px);
   font-weight: 300;
   color: var(--white);

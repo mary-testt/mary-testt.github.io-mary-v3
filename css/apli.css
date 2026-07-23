@@ -76,7 +76,7 @@ body { background: var(--white); }
   text-align: center;
 }
 .apli-center-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(22px, 2.8vw, 34px);
   font-weight: 900;
   color: var(--white);
@@ -202,7 +202,7 @@ body { background: var(--white); }
 }
 .apli-header-kicker::before { content: ''; width: 24px; height: 1.5px; background: var(--red); display: block; }
 .apli-header-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(44px, 6vw, 84px);
   font-weight: 900;
   color: var(--white);
@@ -267,7 +267,7 @@ body { background: var(--white); }
 .sec.dark .kicker::before { background: rgba(255,255,255,.3); }
 
 .sh {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(32px, 4.5vw, 60px);
   font-weight: 900; line-height: .96;
   text-transform: uppercase; letter-spacing: -.01em;
@@ -322,7 +322,7 @@ body { background: var(--white); }
 }
 .empaque-info { padding: 20px 22px; }
 .empaque-name {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 18px; font-weight: 700; text-transform: uppercase;
   letter-spacing: .04em; color: var(--gray-800); margin-bottom: 6px;
 }
@@ -354,7 +354,7 @@ body { background: var(--white); }
 .ds-main  { width: 70%; height: 75%; top: 0; left: 0; z-index: 2; }
 .ds-small { width: 55%; height: 55%; bottom: 0; right: 0; z-index: 3; }
 .digital-text h4 {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 24px; font-weight: 700; text-transform: uppercase;
   letter-spacing: .04em; color: var(--gray-800); margin-bottom: 14px;
 }
@@ -416,7 +416,7 @@ body { background: var(--white); }
   display: inline-block; margin-bottom: 8px;
 }
 .ext-name {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 22px; font-weight: 700; text-transform: uppercase;
   color: var(--white); letter-spacing: .03em;
 }
@@ -504,7 +504,7 @@ body { background: var(--white); }
   min-width: 220px;
 }
 .mapa-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(16px, 1.8vw, 26px);
   font-weight: 400;
   text-transform: uppercase;
@@ -698,7 +698,7 @@ body { background: var(--white); }
 }
 
 .apli-intro-num {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .12em;
@@ -739,7 +739,7 @@ body { background: var(--white); }
 }
 
 .apli-intro-title {
-  font-family: 'Barlow Condensed', 'Montserrat', sans-serif;
+  font-family: var(--cond);
   font-size: clamp(48px, 7vw, 96px);
   font-weight: 300;
   color: var(--white);
@@ -773,7 +773,7 @@ body { background: var(--white); }
 }
 
 .apli-intro-page {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--cond);
   font-size: 11px;
   font-weight: 400;
   letter-spacing: .06em;

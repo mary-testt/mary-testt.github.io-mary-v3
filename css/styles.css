@@ -1,6 +1,6 @@
 :root {
-  --red: #C60017;
-  --red-dark: #C60017;
+  --red: #C70017;
+  --red-dark: #C70017;
   --red-muted: #fdf0ef;
   --white: #ffffff;
   --gray-50: #f8f8f8;
@@ -12,8 +12,8 @@
   --black: rgb(0, 0, 0);
   --nav-h: 68px;
   --ease: cubic-bezier(.4,0,.2,1);
-  --font: 'Montserrat', sans-serif;
-  --cond: 'Barlow Condensed', sans-serif;
+  --font: 'Roboto Condensed Light', sans-serif;
+  --cond: 'Roboto Light', sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overscroll-behavior-y:none}
@@ -25,16 +25,19 @@ body.lang-es .en{display:none!important}
 /* ─── NAV ─── */
 nav{
   position:fixed;inset:0 0 auto 0;height:var(--nav-h);
-  background:#C60017;
+  background:#C70017;
   display:flex;align-items:center;justify-content:space-between;
   padding:0 40px;z-index:3000;
   transition:background .4s var(--ease);
 }
-nav.solid{background:#C60017}
-nav.menu-open-state{background:#C60017!important}
+nav.solid{background:#C70017}
+nav.menu-open-state{background:#C70017!important}
 
-.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;position:relative;z-index:3100}
-.nav-badge{height:34px;width:auto;display:block}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;position:relative;z-index:3100;height:34px}
+.nav-badge{height:34px;width:auto;display:block;position:absolute;left:0;top:0;transition:opacity .7s cubic-bezier(.4,0,.2,1)}
+.nav-badge-scrolled{opacity:0}
+nav.solid .nav-badge-default{opacity:0}
+nav.solid .nav-badge-scrolled{opacity:1}
 .nav-wordmark{font-size:11px;font-weight:300;letter-spacing:.18em;text-transform:uppercase;color:rgb(0, 0, 0);line-height:1.35}
 .nav-wordmark strong{display:block;color:var(--white);font-weight:700;font-size:13px;letter-spacing:.06em}
 
@@ -973,24 +976,38 @@ footer{background:#080808;padding:52px 48px 32px}
 }
 
 /* ════════════════════════════════════════
-   FRUTIGER LT — Custom font for titles
+   TYPOGRAPHY — Roboto Light (titles) / Roboto Condensed Light (text)
 ════════════════════════════════════════ */
 @font-face {
-  font-family: 'Frutiger LT';
-  src: url('../fonts/Frutiger_LT_67_Bold.ttf') format('truetype');
+  font-family: 'Roboto Light';
+  src: url('../fonts/Roboto-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Condensed Light';
+  src: url('../fonts/RobotoCondensed-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto Condensed Light';
+  src: url('../fonts/RobotoCondensed-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Frutiger LT';
-  src: url('../fonts/Frutiger_LT_77_Black.ttf') format('truetype');
+  font-family: 'Roboto Condensed Light';
+  src: url('../fonts/RobotoCondensed-Black.ttf') format('truetype');
   font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 
-/* Apply Frutiger to all section headings */
+/* Apply the title font to all headings */
 .sh,
 .esencia-sec-h,
 .esencia-big-tag .ebt-bold,
@@ -1001,12 +1018,12 @@ footer{background:#080808;padding:52px 48px 32px}
 .tname,
 .fbname,
 h1, h2, h3 {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif !important;
+  font-family: var(--cond) !important;
 }
 
-/* Menu overlay titles also use Frutiger */
+/* Menu overlay titles also use the title font */
 .menu-btn-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif !important;
+  font-family: var(--cond) !important;
 }
 
 /* ════════════════════════════════════════
@@ -1026,7 +1043,7 @@ h1, h2, h3 {
   align-items: center;
 }
 .split-intro-h {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif !important;
+  font-family: var(--cond) !important;
   font-size: clamp(32px, 4.5vw, 58px);
   font-weight: 300;
   line-height: 1.12;
@@ -1034,6 +1051,7 @@ h1, h2, h3 {
   letter-spacing: -.02em;
 }
 .split-intro-body {
+  font-family: var(--font);
   font-size: 15px;
   font-weight: 300;
   line-height: 1.75;
@@ -1080,7 +1098,7 @@ h1, h2, h3 {
   gap: 20px;
 }
 .tagline-band-h {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif !important;
+  font-family: var(--cond) !important;
   font-size: clamp(40px, 6vw, 76px);
   font-weight: 300;
   line-height: 1.05;
@@ -1140,7 +1158,7 @@ h1, h2, h3 {
   margin-bottom: 36px;
 }
 .asset-carousel-title {
-  font-family: 'Frutiger LT', 'Barlow Condensed', sans-serif !important;
+  font-family: var(--cond) !important;
   font-size: clamp(26px, 3.5vw, 40px);
   font-weight: 300;
   color: var(--gray-800);
@@ -1248,7 +1266,7 @@ h1, h2, h3 {
 .ac-preview-type { flex-direction: column; align-items: flex-start; padding: 28px 28px 0; margin: 0; gap: 12px; }
 .ac-type-block { display: flex; flex-direction: column; gap: 8px; }
 .ac-type-big {
-  font-family: 'Frutiger LT', sans-serif;
+  font-family: var(--cond);
   font-weight: 900;
   font-size: 80px;
   line-height: 1;
@@ -1293,7 +1311,7 @@ h1, h2, h3 {
 .ac-os-ring-2 { width: 82px;  height: 82px;  border-color: rgba(255,255,255,.4); }
 .ac-os-ring-3 { width: 48px;  height: 48px;  border-color: rgba(255,255,255,.65); }
 .ac-os-letter {
-  font-family: 'Frutiger LT', sans-serif;
+  font-family: var(--cond);
   font-weight: 900;
   font-size: 32px;
   color: white;
@@ -1303,7 +1321,7 @@ h1, h2, h3 {
 /* ── Voice card ── */
 .ac-preview-voice { align-items: flex-start; justify-content: flex-end; flex-direction: column; padding: 20px 28px 28px; margin: 0; }
 .ac-voice-text {
-  font-family: 'Frutiger LT', sans-serif;
+  font-family: var(--cond);
   font-weight: 900;
   font-size: 38px;
   color: var(--gray-800);
@@ -1361,8 +1379,8 @@ h1, h2, h3 {
 }
 .foundation-card:hover { border-color: transparent; box-shadow: 0 10px 32px rgba(0,0,0,.08); transform: translateY(-3px); }
 .foundation-card:hover::before { transform: scaleX(1); }
-.foundation-num { font-family: 'Frutiger LT','Barlow Condensed',sans-serif; font-size: 60px; font-weight: 900; color: var(--gray-200); line-height: 1; margin-bottom: 6px; }
-.foundation-card-title { font-family: 'Frutiger LT','Barlow Condensed',sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--gray-800); margin-bottom: 10px; }
+.foundation-num { font-family: var(--cond); font-size: 60px; font-weight: 900; color: var(--gray-200); line-height: 1; margin-bottom: 6px; }
+.foundation-card-title { font-family: var(--cond); font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--gray-800); margin-bottom: 10px; }
 .foundation-card-text { font-size: 14px; color: var(--gray-600); line-height: 1.7; font-weight: 300; }
 @media (max-width: 1024px) { .foundation-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 768px)  { .foundation-grid { grid-template-columns: 1fr; } }
