@@ -34,7 +34,7 @@ nav.solid{background:#C70017}
 nav.menu-open-state{background:#C70017!important}
 
 .nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;position:relative;z-index:3100;height:34px}
-.nav-badge{height:34px;width:auto;display:block;position:absolute;left:0;top:0;transition:opacity .7s cubic-bezier(.4,0,.2,1)}
+.nav-badge{height:30px;width:auto;display:block;position:absolute;left:0;top:0;transition:opacity .7s cubic-bezier(.4,0,.2,1)}
 .nav-badge-scrolled{opacity:0}
 nav.solid .nav-badge-default{opacity:0}
 nav.solid .nav-badge-scrolled{opacity:1}
@@ -77,6 +77,8 @@ nav.solid .nav-badge-scrolled{opacity:1}
 .menu-ov.open .menu-item:nth-child(2){opacity:1;transform:none;transition-delay:.09s}
 .menu-ov.open .menu-item:nth-child(3){opacity:1;transform:none;transition-delay:.14s}
 .menu-ov.open .menu-item:nth-child(4){opacity:1;transform:none;transition-delay:.19s}
+.menu-ov.open .menu-item:nth-child(5){opacity:1;transform:none;transition-delay:.24s}
+.menu-ov.open .menu-item:nth-child(6){opacity:1;transform:none;transition-delay:.29s}
 
 .menu-btn{
   display:flex;align-items:center;justify-content:space-between;
