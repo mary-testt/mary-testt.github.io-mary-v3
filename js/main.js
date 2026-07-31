@@ -106,96 +106,12 @@ const obs = new IntersectionObserver(
 document.querySelectorAll('.rv').forEach(el => obs.observe(el));
 
 // ════════════════════════════════════════
-//  ASSET CAROUSEL
-// ════════════════════════════════════════
-(function () {
-  const track   = document.getElementById('carouselTrack');
-  const btnPrev = document.getElementById('carouselPrev');
-  const btnNext = document.getElementById('carouselNext');
-  if (!track || !btnPrev || !btnNext) return;
-
-  const cards = track.querySelectorAll('.ac-card');
-  const GAP   = 16;
-  let current = 0;
-
-  function cardWidth()    { return cards[0].getBoundingClientRect().width + GAP; }
-  function visibleCount() { return Math.floor(track.parentElement.clientWidth / cardWidth()); }
-  function maxIndex()     { return Math.max(0, cards.length - visibleCount()); }
-
-  function go(idx) {
-    current = Math.max(0, Math.min(idx, maxIndex()));
-    track.style.transform = `translateX(-${current * cardWidth()}px)`;
-    btnPrev.disabled = current === 0;
-    btnNext.disabled = current >= maxIndex();
-  }
-
-  btnPrev.addEventListener('click', () => go(current - 1));
-  btnNext.addEventListener('click', () => go(current + 1));
-
-  // ── Drag / swipe ──
-  let startX     = 0;
-  let dragDelta  = 0;
-  let isDragging = false;
-  let didDrag    = false;       // true if mouse moved enough to count as a drag
-  let baseTranslate = 0;
-
-  function currentTranslate() { return -(current * cardWidth()); }
-
-  function onDragStart(x) {
-    isDragging    = true;
-    didDrag       = false;
-    startX        = x;
-    dragDelta     = 0;
-    baseTranslate = currentTranslate();
-    track.style.transition = 'none';
-    track.style.cursor     = 'grabbing';
-  }
-  function onDragMove(x) {
-    if (!isDragging) return;
-    dragDelta = x - startX;
-    if (Math.abs(dragDelta) > 6) didDrag = true;   // threshold to count as real drag
-    track.style.transform = `translateX(${baseTranslate + dragDelta}px)`;
-  }
-  function onDragEnd() {
-    if (!isDragging) return;
-    isDragging             = false;
-    track.style.transition = '';
-    track.style.cursor     = '';
-    const threshold = cardWidth() * 0.25;
-    if      (dragDelta < -threshold) go(current + 1);
-    else if (dragDelta >  threshold) go(current - 1);
-    else go(current);
-  }
-
-  // Block click on cards if the user actually dragged
-  track.addEventListener('click', e => {
-    if (didDrag) {
-      e.preventDefault();
-      e.stopPropagation();
-      didDrag = false;
-    }
-  }, true);   // capture phase — runs before the link's own click handler
-
-  // Mouse events
-  track.addEventListener('mousedown', e => { e.preventDefault(); onDragStart(e.clientX); });
-  document.addEventListener('mousemove', e => onDragMove(e.clientX));
-  document.addEventListener('mouseup',   () => onDragEnd());
-
-  // Touch events
-  track.addEventListener('touchstart', e => { onDragStart(e.touches[0].clientX); },  { passive: true });
-  track.addEventListener('touchmove',  e => { onDragMove(e.touches[0].clientX); },   { passive: true });
-  track.addEventListener('touchend',   () => { onDragEnd(); });
-
-  go(0);
-  window.addEventListener('resize', () => go(Math.min(current, maxIndex())));
-})();
-
-
-// ════════════════════════════════════════
 //  3D CARD TILT
 // ════════════════════════════════════════
 (function () {
-  const TILT_SEL = '.ac-card, .attr-card, .foundation-card, .empaque-card';
+  if (!supportsFinePointer() || prefersReducedMotion()) return;
+
+  const TILT_SEL = '.ac-card, .attr-card, .foundation-card, .empaque-card, .lv-card, .ext-card';
   const MAX_DEG  = 6;   // max rotation degrees — subtle for editorial feel
 
   document.querySelectorAll(TILT_SEL).forEach(card => {

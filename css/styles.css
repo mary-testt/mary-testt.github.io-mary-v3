@@ -34,7 +34,7 @@ nav.solid{background:#C70017}
 nav.menu-open-state{background:#C70017!important}
 
 .nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;position:relative;z-index:3100;height:34px}
-.nav-badge{height:30px;width:auto;display:block;position:absolute;left:0;top:0;transition:opacity .7s cubic-bezier(.4,0,.2,1)}
+.nav-badge{height:26px;width:auto;display:block;position:absolute;left:0;top:0;transition:opacity .7s cubic-bezier(.4,0,.2,1)}
 .nav-badge-scrolled{opacity:0}
 nav.solid .nav-badge-default{opacity:0}
 nav.solid .nav-badge-scrolled{opacity:1}
@@ -165,7 +165,7 @@ nav.solid .nav-badge-scrolled{opacity:1}
 .hero-sup-text{font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgb(255, 255, 255)}
 
 .hero-logo{
-  width:min(460px,72vw);height:auto;display:block;
+  width:min(430px,68.4vw);height:auto;display:block;
   filter:drop-shadow(0 0 72px rgba(218,43,31,.22));
 }
 .hero-tagline{
@@ -225,6 +225,28 @@ nav.solid .nav-badge-scrolled{opacity:1}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.on{opacity:1;transform:none}
 .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* Auto-stagger for grids/lists — put .rv-group on the container, .rv on each child */
+.rv-group > *:nth-child(1){transition-delay:.05s}
+.rv-group > *:nth-child(2){transition-delay:.11s}
+.rv-group > *:nth-child(3){transition-delay:.17s}
+.rv-group > *:nth-child(4){transition-delay:.23s}
+.rv-group > *:nth-child(5){transition-delay:.29s}
+.rv-group > *:nth-child(6){transition-delay:.35s}
+.rv-group > *:nth-child(n+7){transition-delay:.4s}
+
+/* Reveal variants */
+.rv.rv-scale{opacity:0;transform:scale(.94);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.rv.rv-scale.on{opacity:1;transform:none}
+
+.rv.rv-blur{opacity:0;transform:translateY(14px);filter:blur(6px);transition:opacity .6s var(--ease),transform .6s var(--ease),filter .6s var(--ease)}
+.rv.rv-blur.on{opacity:1;transform:none;filter:blur(0)}
+
+.rv.rv-fade{opacity:0;transform:none;transition:opacity .5s var(--ease)}
+.rv.rv-fade.on{opacity:1}
+
+.rv.rv-tag{opacity:0;transform:translateY(6px) scale(.92);transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.rv.rv-tag.on{opacity:1;transform:none}
 
 /* ─── ABOUT GRID ─── */
 .about-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:60px;align-items:start;margin-bottom:72px}
@@ -333,7 +355,8 @@ nav.solid .nav-badge-scrolled{opacity:1}
 .trole{font-size:11px;color:var(--red);font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px}
 .tdesc{font-size:13px;color:var(--gray-600);line-height:1.6;font-weight:300}
 .tweights{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
-.twt{font-size:11px;background:var(--gray-100);color:var(--gray-600);padding:3px 10px;border-radius:4px;font-weight:500}
+.twt{font-size:11px;background:var(--gray-100);color:var(--gray-600);padding:3px 10px;border-radius:4px;font-weight:500;transition:background .15s var(--ease),color .15s var(--ease),transform .15s var(--ease),box-shadow .15s var(--ease)}
+.twt:hover{background:var(--red-muted);color:var(--red);transform:translateY(-2px);box-shadow:0 4px 10px rgba(0,0,0,.08)}
 
 /* ─── TAGLINE SECTION ─── */
 .tagline-card{
@@ -1166,20 +1189,6 @@ h1, h2, h3 {
   color: var(--gray-800);
   letter-spacing: -.01em;
 }
-.carousel-nav { display: flex; gap: 8px; }
-.carousel-arrow {
-  width: 44px; height: 44px;
-  border-radius: 50%;
-  border: 1.5px solid var(--gray-200);
-  background: var(--white);
-  color: var(--gray-800);
-  font-size: 22px;
-  display: flex; align-items: center; justify-content: center;
-  transition: all .2s; line-height: 1;
-}
-.carousel-arrow:hover  { border-color: var(--red); color: var(--red); background: var(--red-muted); }
-.carousel-arrow:disabled { opacity: .3; pointer-events: none; }
-
 /* Track starts at same left-indent as header */
 .carousel-track-wrap {
   max-width: 1200px;
@@ -1190,11 +1199,17 @@ h1, h2, h3 {
 .carousel-track {
   display: flex;
   gap: 23px;
-  transition: transform .5s cubic-bezier(.4,0,.2,1);
+  width: max-content;
+  animation: ac-scroll 30s linear infinite;
   will-change: transform;
   padding-bottom: 8px; /* room for hover shadow */
   user-select: none;
   margin: 10px;
+}
+.carousel-track:hover { animation-play-state: paused; }
+@keyframes ac-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
 }
 
 /* Cards */
@@ -1337,6 +1352,8 @@ h1, h2, h3 {
   display: block;
   font-size: 32px;
 }
+.ac-card.ac-red .ac-voice-text { color: var(--white); }
+.ac-card.ac-red .ac-voice-text em { color: rgba(255,255,255,.7); }
 
 /* ── Responsive ── */
 @media (max-width: 1024px) {
@@ -1408,4 +1425,37 @@ body {
 }
 body.page-ready   { opacity: 1; }
 body.page-leaving { opacity: 0 !important; pointer-events: none; }
+
+/* ════════════════════════════════════════
+   EFFECTS TOOLKIT — spotlight, text reveal,
+   scroll progress, brand ticker
+════════════════════════════════════════ */
+
+/* Cursor-tracked spotlight glow — add class "spotlight" to a positioned section */
+.spotlight{--sx:50%;--sy:40%}
+.spotlight::after{
+  content:'';position:absolute;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(480px circle at var(--sx) var(--sy), rgba(255,255,255,.10), transparent 65%);
+}
+
+/* Line-by-line text reveal — created dynamically by initLineReveal() */
+.tr-line{overflow:hidden;display:block}
+.tr-line-inner{display:block;transform:translateY(100%);opacity:0;transition:transform .5s var(--ease),opacity .5s var(--ease)}
+.tr-on .tr-line-inner{transform:none;opacity:1}
+.tr-line:nth-child(1) .tr-line-inner{transition-delay:0ms}
+.tr-line:nth-child(2) .tr-line-inner{transition-delay:90ms}
+.tr-line:nth-child(3) .tr-line-inner{transition-delay:180ms}
+
+/* Scroll progress bar */
+.scroll-progress{
+  position:fixed;top:var(--nav-h);left:0;width:100%;height:3px;
+  background:var(--red);transform-origin:left;transform:scaleX(0);
+  transition:transform .1s linear;z-index:2999;pointer-events:none;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .scroll-progress{transition:none}
+  .tr-line-inner{transition-duration:.01ms}
+  .carousel-track{animation:none}
+}
 

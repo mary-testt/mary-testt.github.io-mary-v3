@@ -11,7 +11,7 @@
 <body class="lang-es">
 
 <!-- ══ NAV ══ -->
-<nav id="nav">
+<nav id="nav" class="spotlight">
   <a href="index.html" class="nav-logo">
     <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge">
   </a>
@@ -19,6 +19,7 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ══ MENU OVERLAY ══ -->
 <div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
@@ -47,13 +48,6 @@
       </li>
 
       <li class="menu-item">
-        <a href="comercial.html" class="menu-title-link cl">
-          <span class="menu-btn-title es">Comercial</span>
-          <span class="menu-btn-title en">Commercial</span>
-        </a>
-      </li>
-
-      <li class="menu-item">
         <a href="contact.html" class="menu-title-link cl">
           <span class="menu-btn-title es">Contacto</span>
           <span class="menu-btn-title en">Contact</span>
@@ -74,7 +68,7 @@
 </div>
 
 <!-- ══ PAGE HERO ══ -->
-<header class="page-hero">
+<header class="page-hero spotlight">
   <div class="page-hero-inner">
     <div class="page-hero-kicker es">Comercial</div>
     <div class="page-hero-kicker en">Commercial</div>
@@ -129,6 +123,11 @@
   </div>
 </footer>
 
+<script src="js/effects.js"></script>
 <script src="js/main.js"></script>
+<script>
+  document.querySelectorAll('.page-hero-title').forEach(el => initLineReveal(el, { trigger: 'load' }));
+  initSpotlight('.spotlight');
+</script>
 </body>
 </html>

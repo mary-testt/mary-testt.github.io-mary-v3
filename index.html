@@ -10,7 +10,7 @@
 <body class="lang-es">
 
 <!-- ══ NAV ══ -->
-<nav id="nav">
+<nav id="nav" class="spotlight">
   <a href="#" class="nav-logo">
     <img src="img/hex.png" alt="Logo Alimentos Mary" class="nav-badge nav-badge-default">
     <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge nav-badge-scrolled">
@@ -19,6 +19,7 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ══ MENU OVERLAY ══ -->
 <div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
@@ -48,13 +49,6 @@
       </li>
 
       <li class="menu-item">
-        <a href="comercial.html" class="menu-title-link cl">
-          <span class="menu-btn-title es">Comercial</span>
-          <span class="menu-btn-title en">Commercial</span>
-        </a>
-      </li>
-
-      <li class="menu-item">
         <a href="contact.html" class="menu-title-link cl">
           <span class="menu-btn-title es">Contacto</span>
           <span class="menu-btn-title en">Contact</span>
@@ -76,7 +70,7 @@
 </div>
 
 <!-- ══ HERO ══ -->
-<section class="hero" id="home">
+<section class="hero spotlight" id="home">
   <div class="hero-body">
     <div class="hero-sup">
       <div class="hero-sup-line"></div>
@@ -85,21 +79,10 @@
       <div class="hero-sup-line"></div>
     </div>
 
-    <img
-      class="hero-logo"
-      src="/mnt/user-data/uploads/LOGO_MARY-08.png"
-      alt="Mary"
-      onerror="this.style.display='none';document.getElementById('hsvg').style.display='block'"
-    />
-    <img id="hsvg" src="img/logo.png" alt="Logo Grande Mary" style="display:none; width:min(460px,72vw); height:auto;">
+    <img class="hero-logo" src="img/logo.png" alt="Mary" />
 
     <p class="hero-tagline es"><em>Mary</em> te inspira</p>
     <p class="hero-tagline en"><em>Mary</em> inspires you</p>
-  </div>
-  <div class="hero-scroll">
-    <span class="hero-scroll-txt es">Explorar</span>
-    <span class="hero-scroll-txt en">Explore</span>
-    <div class="hero-scroll-bar"></div>
   </div>
 </section>
 
@@ -119,17 +102,41 @@
   </div>
 </section>
 
-<!-- ══ TAGLINE CARD — "Mary te inspira" ══ -->
-<section class="tagline-band" id="tagline-band">
-  <div class="tagline-band-card rv">
-    <div class="tagline-band-text">
-      <span class="tagline-band-h es">Mary <em>te inspira.</em></span>
-      <span class="tagline-band-h en">Mary <em>inspires you.</em></span>
+<section class="sec atrib-section" id="atributos-visual" style="background:var(--gray-50);">
+  <div class="inner">
+    <div class="kicker es">Atributos de Marca</div>
+    <div class="kicker en">Brand Attributes</div>
+
+    <div class="atrib-inner-grid rv">
+      <div class="atrib-left-inner">
+        <p class="atrib-body-txt es"><strong>Mary</strong> es una marca con una amplia trayectoria que se mantiene vigente a través de su expresión gráfica, gracias a ella construye una personalidad única, asociada a sus atributos.</p>
+        <p class="atrib-body-txt en"><strong>Mary</strong> is a brand with an extensive track record that remains relevant through its graphic expression, through which it builds a unique personality associated with its attributes.</p>
+        <div class="atrib-label-block">
+          <span class="atrib-label es">ATRIBUTOS<br>DE MARCA</span>
+          <span class="atrib-label en">BRAND<br>ATTRIBUTES</span>
+          <div class="atrib-label-line"></div>
+        </div>
+      </div>
+
+      <div class="atrib-right-inner">
+        <div class="atrib-words rv-group" aria-hidden="true">
+          <span class="aw aw-1 es rv rv-blur">INNOVADORA</span>
+          <span class="aw aw-1 en rv rv-blur">INNOVATIVE</span>
+          <span class="aw aw-2 es rv rv-blur">VERSÁTIL</span>
+          <span class="aw aw-2 en rv rv-blur">VERSATILE</span>
+          <span class="aw aw-3 es rv rv-blur"><em>EXPERIMENTADA</em></span>
+          <span class="aw aw-3 en rv rv-blur"><em>EXPERIENCED</em></span>
+          <span class="aw aw-4 es rv rv-blur">ALIADA</span>
+          <span class="aw aw-4 en rv rv-blur">ALLIED</span>
+        </div>
+        <img
+          class="atrib-person"
+          src="img/atributos-person.png"
+          alt="Persona con camiseta Mary"
+          onerror="this.style.display='none'"
+        />
+      </div>
     </div>
-    <p class="tagline-band-sub es">Así como nuestra historia nos dio forma, nuestra misión es inspirar a quienes nos rodean. La marca es el vehículo de esa inspiración.</p>
-    <p class="tagline-band-sub en">Just as our history shaped us, our mission is to inspire those around us. The brand is the vehicle for that inspiration.</p>
-    <a href="about.html" class="tagline-band-btn es">Acerca de Mary</a>
-    <a href="about.html" class="tagline-band-btn en">About Mary</a>
   </div>
 </section>
 
@@ -140,16 +147,12 @@
       <h2 class="asset-carousel-title rv es">Explora los activos</h2>
       <h2 class="asset-carousel-title rv en">Explore our assets</h2>
     </div>
-    <div class="carousel-nav">
-      <button class="carousel-arrow" id="carouselPrev" aria-label="Anterior">&#8249;</button>
-      <button class="carousel-arrow" id="carouselNext" aria-label="Siguiente">&#8250;</button>
-    </div>
   </div>
 
   <div class="carousel-track-wrap">
     <div class="carousel-track" id="carouselTrack">
 
-      <!-- 01 Spark -->
+      <!-- Set 1 -->
       <a href="identidad.html#logo" class="ac-card ac-red">
         <span class="ac-label">Spark</span>
         <div class="ac-preview ac-preview-spark">
@@ -157,15 +160,6 @@
         </div>
       </a>
 
-      <!-- 02 Wordmark -->
-      <a href="identidad.html#logo" class="ac-card ac-white">
-        <span class="ac-label dark">Wordmark</span>
-        <div class="ac-preview">
-          <img src="img/mary.png" alt="Logo de Spark" class="ac-preview-img">
-        </div>
-      </a>
-
-      <!-- 03 Color -->
       <a href="identidad.html#color" class="ac-card ac-color-card">
         <span class="ac-label">Color</span>
         <div class="ac-preview ac-preview-color">
@@ -175,19 +169,7 @@
         </div>
       </a>
 
-      <!-- 04 Type -->
-      <a href="identidad.html#tipografias" class="ac-card ac-white">
-        <span class="ac-label dark">Type</span>
-        <div class="ac-preview ac-preview-type">
-          <div class="ac-type-block">
-            <span class="ac-type-big">Aa</span>
-            <span class="ac-type-small">Roboto Light<br>Roboto Condensed Light</span>
-          </div>
-        </div>
-      </a>
-
-      <!-- 05 Layouts -->
-      <a href="identidad.html#elementos" class="ac-card ac-dark">
+      <a href="identidad.html#elementos" class="ac-card ac-red">
         <span class="ac-label">Layouts</span>
         <div class="ac-preview ac-preview-layout">
           <div class="ac-layout-grid">
@@ -200,24 +182,73 @@
         </div>
       </a>
 
-      <!-- 06 Brand OS -->
-      <a href="identidad.html" class="ac-card ac-red">
-        <span class="ac-label">Brand OS</span>
+      <a href="about.html#esencia-marca" class="ac-card ac-red">
+        <span class="ac-label">Voice</span>
+        <div class="ac-preview ac-preview-voice">
+          <span class="ac-voice-text">Mary<br><em>te inspira</em></span>
+        </div>
+      </a>
+
+      <a href="comercial.html" class="ac-card ac-red">
+        <span class="ac-label es">Comercial</span>
+        <span class="ac-label en">Commercial</span>
         <div class="ac-preview">
           <div class="ac-brand-os">
             <div class="ac-os-ring ac-os-ring-1"></div>
             <div class="ac-os-ring ac-os-ring-2"></div>
             <div class="ac-os-ring ac-os-ring-3"></div>
-            <span class="ac-os-letter">M</span>
+            <span class="ac-os-letter">C</span>
           </div>
         </div>
       </a>
 
-      <!-- 07 Voice -->
-      <a href="about.html#esencia-marca" class="ac-card ac-white">
-        <span class="ac-label dark">Voice</span>
+      <!-- Set 2 (duplicado para bucle continuo) -->
+      <a href="identidad.html#logo" class="ac-card ac-red">
+        <span class="ac-label">Spark</span>
+        <div class="ac-preview ac-preview-spark">
+          <img src="img/mary.png" alt="Logo de Spark" class="ac-preview-img">
+        </div>
+      </a>
+
+      <a href="identidad.html#color" class="ac-card ac-color-card">
+        <span class="ac-label">Color</span>
+        <div class="ac-preview ac-preview-color">
+          <div class="ac-color-top"></div>
+          <div class="ac-color-mid"></div>
+          <div class="ac-color-bot"></div>
+        </div>
+      </a>
+
+      <a href="identidad.html#elementos" class="ac-card ac-red">
+        <span class="ac-label">Layouts</span>
+        <div class="ac-preview ac-preview-layout">
+          <div class="ac-layout-grid">
+            <div class="ac-layout-block ac-lb-tall"></div>
+            <div class="ac-layout-col">
+              <div class="ac-layout-block ac-lb-sq"></div>
+              <div class="ac-layout-block ac-lb-sq"></div>
+            </div>
+          </div>
+        </div>
+      </a>
+
+      <a href="about.html#esencia-marca" class="ac-card ac-red">
+        <span class="ac-label">Voice</span>
         <div class="ac-preview ac-preview-voice">
           <span class="ac-voice-text">Mary<br><em>te inspira</em></span>
+        </div>
+      </a>
+
+      <a href="comercial.html" class="ac-card ac-red">
+        <span class="ac-label es">Comercial</span>
+        <span class="ac-label en">Commercial</span>
+        <div class="ac-preview">
+          <div class="ac-brand-os">
+            <div class="ac-os-ring ac-os-ring-1"></div>
+            <div class="ac-os-ring ac-os-ring-2"></div>
+            <div class="ac-os-ring ac-os-ring-3"></div>
+            <span class="ac-os-letter">C</span>
+          </div>
         </div>
       </a>
 
@@ -268,6 +299,12 @@
     </div>
   </div>
 </footer>
+<script src="js/effects.js"></script>
 <script src="js/main.js"></script>
+<script>
+  initMagnetic('.split-intro-btn', { lift: 1 });
+  initMagnetic('.tagline-band-btn', { lift: 1 });
+  initSpotlight('.spotlight');
+</script>
 </body>
 </html>

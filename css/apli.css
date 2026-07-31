@@ -672,6 +672,10 @@ body { background: var(--white); }
 .mapa-table tbody tr:nth-child(even) td { background-color: var(--gray-50); }
 .mapa-table tbody tr td.mapa-cell-apli { background: var(--black); }
 
+/* Row hover highlight */
+.mapa-table td { transition: background-color .2s var(--ease); }
+.mapa-table tbody tr:hover td:not(.mapa-cell-apli) { background-color: var(--red-muted); }
+
 @media (max-width: 768px) {
   .mapa-hero { padding: 48px 16px; }
   .mapa-cell-name { font-size: 10px; }
@@ -696,6 +700,7 @@ body { background: var(--white); }
   padding: clamp(40px, 6vw, 80px) clamp(32px, 5vw, 72px);
   position: relative;
 }
+.apli-intro-text > * { position: relative; z-index: 1; }
 
 .apli-intro-num {
   font-family: var(--cond);

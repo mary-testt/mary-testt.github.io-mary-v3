@@ -10,7 +10,7 @@
 <body class="lang-es">
 
 <!-- ══ NAV ══ -->
-<nav id="nav">
+<nav id="nav" class="spotlight">
   <a href="index.html" class="nav-logo">
     <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge">
   </a>
@@ -18,6 +18,7 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ══ MENU OVERLAY ══ -->
 <div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
@@ -42,13 +43,6 @@
         <a href="identidad.html#logo" class="menu-title-link cl">
           <span class="menu-btn-title es">Identidad de Marca</span>
           <span class="menu-btn-title en">Brand Identity</span>
-        </a>
-      </li>
-
-      <li class="menu-item">
-        <a href="comercial.html" class="menu-title-link cl">
-          <span class="menu-btn-title es">Comercial</span>
-          <span class="menu-btn-title en">Commercial</span>
         </a>
       </li>
 
@@ -97,7 +91,7 @@
 </section>
 
 <!-- ══ PAGE HERO ══ -->
-<header class="page-hero">
+<header class="page-hero spotlight">
   <div class="page-hero-inner">
     <div class="page-hero-kicker es">01 — Acerca de Mary</div>
     <div class="page-hero-kicker en">01 — About Mary</div>
@@ -132,50 +126,11 @@
     </div>
 
     <!-- Attribute cards -->
-    <div class="attr-grid rv d1">
-      <div class="attr-card"><div class="attr-n">01</div><div class="attr-w es">Innovadora</div><div class="attr-w en">Innovative</div><p class="attr-d es">Siempre a la vanguardia, buscando nuevas formas de aportar valor al consumidor.</p><p class="attr-d en">Always at the forefront, seeking new ways to add value.</p></div>
-      <div class="attr-card"><div class="attr-n">02</div><div class="attr-w es">Versátil</div><div class="attr-w en">Versatile</div><p class="attr-d es">Adaptable a múltiples contextos y necesidades del consumidor moderno.</p><p class="attr-d en">Adaptable to multiple contexts and needs of the modern consumer.</p></div>
-      <div class="attr-card"><div class="attr-n">03</div><div class="attr-w es">Experimentada</div><div class="attr-w en">Experienced</div><p class="attr-d es">Décadas de trayectoria avalan cada producto y decisión de la marca.</p><p class="attr-d en">Decades of experience back every product and brand decision.</p></div>
-      <div class="attr-card"><div class="attr-n">04</div><div class="attr-w es">Aliada</div><div class="attr-w en">Allied</div><p class="attr-d es">Un compañero de vida en cada cocina venezolana, presente en los momentos que importan.</p><p class="attr-d en">A life companion in every Venezuelan kitchen, present in the moments that matter.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ ATRIBUTOS DE MARCA — visual split ══ -->
-<section class="sec atrib-section" id="atributos-visual" style="background:var(--gray-50);">
-  <div class="inner">
-    <div class="kicker es">Atributos de Marca</div>
-    <div class="kicker en">Brand Attributes</div>
-
-    <div class="atrib-inner-grid rv">
-      <div class="atrib-left-inner">
-        <p class="atrib-body-txt es"><strong>Mary</strong> es una marca con una amplia trayectoria que se mantiene vigente a través de su expresión gráfica, gracias a ella construye una personalidad única, asociada a sus atributos.</p>
-        <p class="atrib-body-txt en"><strong>Mary</strong> is a brand with an extensive track record that remains relevant through its graphic expression, through which it builds a unique personality associated with its attributes.</p>
-        <div class="atrib-label-block">
-          <span class="atrib-label es">ATRIBUTOS<br>DE MARCA</span>
-          <span class="atrib-label en">BRAND<br>ATTRIBUTES</span>
-          <div class="atrib-label-line"></div>
-        </div>
-      </div>
-
-      <div class="atrib-right-inner">
-        <div class="atrib-words" aria-hidden="true">
-          <span class="aw aw-1 es">INNOVADORA</span>
-          <span class="aw aw-1 en">INNOVATIVE</span>
-          <span class="aw aw-2 es">VERSÁTIL</span>
-          <span class="aw aw-2 en">VERSATILE</span>
-          <span class="aw aw-3 es"><em>EXPERIMENTADA</em></span>
-          <span class="aw aw-3 en"><em>EXPERIENCED</em></span>
-          <span class="aw aw-4 es">ALIADA</span>
-          <span class="aw aw-4 en">ALLIED</span>
-        </div>
-        <img
-          class="atrib-person"
-          src="img/atributos-person.png"
-          alt="Persona con camiseta Mary"
-          onerror="this.style.display='none'"
-        />
-      </div>
+    <div class="attr-grid rv-group">
+      <div class="attr-card rv rv-scale"><div class="attr-n">01</div><div class="attr-w es">Innovadora</div><div class="attr-w en">Innovative</div><p class="attr-d es">Siempre a la vanguardia, buscando nuevas formas de aportar valor al consumidor.</p><p class="attr-d en">Always at the forefront, seeking new ways to add value.</p></div>
+      <div class="attr-card rv rv-scale"><div class="attr-n">02</div><div class="attr-w es">Versátil</div><div class="attr-w en">Versatile</div><p class="attr-d es">Adaptable a múltiples contextos y necesidades del consumidor moderno.</p><p class="attr-d en">Adaptable to multiple contexts and needs of the modern consumer.</p></div>
+      <div class="attr-card rv rv-scale"><div class="attr-n">03</div><div class="attr-w es">Experimentada</div><div class="attr-w en">Experienced</div><p class="attr-d es">Décadas de trayectoria avalan cada producto y decisión de la marca.</p><p class="attr-d en">Decades of experience back every product and brand decision.</p></div>
+      <div class="attr-card rv rv-scale"><div class="attr-n">04</div><div class="attr-w es">Aliada</div><div class="attr-w en">Allied</div><p class="attr-d es">Un compañero de vida en cada cocina venezolana, presente en los momentos que importan.</p><p class="attr-d en">A life companion in every Venezuelan kitchen, present in the moments that matter.</p></div>
     </div>
   </div>
 </section>
@@ -276,6 +231,12 @@
   </div>
 </footer>
 
+<script src="js/effects.js"></script>
 <script src="js/main.js"></script>
+<script>
+  document.querySelectorAll('.bf-title').forEach(el => initLineReveal(el, { trigger: 'load' }));
+  document.querySelectorAll('.page-hero-title').forEach(el => initLineReveal(el, { trigger: 'scroll' }));
+  initSpotlight('.spotlight');
+</script>
 </body>
 </html>

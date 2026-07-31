@@ -150,14 +150,85 @@ flex: 1;
   z-index: 2;
   margin-top: 80px;
 }
-.elem-carnet-img {
+/* ── Draggable lanyard card (replaces the old carnet photo) ── */
+.lanyard {
   position: relative;
   z-index: 1;
-  width: clamp(180px, 65%, 260px);
-  height: auto;
-  display: block;
-  filter: drop-shadow(0 8px 28px rgba(0,0,0,.18));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: flex-start;
+  margin-top: 6px;
 }
+.lanyard-anchor {
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--gray-400);
+  box-shadow: inset 0 2px 3px rgba(0,0,0,.2);
+}
+.lanyard-arm {
+  transform-origin: top center;
+  will-change: transform;
+}
+.lanyard-strap {
+  width: 14px;
+  height: 130px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
+  border-radius: 3px;
+  box-shadow: inset -2px 0 4px rgba(0,0,0,.15);
+}
+.lanyard-card {
+  position: relative;
+  width: 148px;
+  height: 208px;
+  margin: -6px auto 0;
+  background: var(--white);
+  border-radius: 14px;
+  box-shadow: 0 22px 44px rgba(0,0,0,.22), 0 4px 10px rgba(0,0,0,.08);
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+.lanyard-card.dragging { cursor: grabbing; }
+.lanyard-card-clip {
+  position: absolute;
+  top: -7px; left: 50%;
+  transform: translateX(-50%);
+  width: 34px; height: 14px;
+  background: var(--gray-400);
+  border-radius: 4px;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,.25);
+}
+.lanyard-card-face {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 22px 16px 0;
+}
+.lanyard-card-logo { width: 72px; height: auto; pointer-events: none; }
+.lanyard-card-divider { width: 36px; height: 2px; background: var(--gray-200); }
+.lanyard-card-name {
+  font-family: var(--cond);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-800);
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+.lanyard-card-tag {
+  font-family: var(--font);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--red);
+  text-transform: uppercase;
+}
+
 /* Right col: color info */
 .elem-color-info { display: flex; flex-direction: column; gap: 0; }
 .elem-color-p { font-size: 14px; font-weight: 300; color: var(--gray-600); line-height: 1.75; margin-bottom: 12px; }
@@ -748,6 +819,7 @@ flex: 1;
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
 }
+@media (prefers-reduced-motion: reduce) { .nocorp-carousel-track { animation: none; } }
 /* Dos bloques de info debajo */
 .nocorp-info {
   display: grid;
