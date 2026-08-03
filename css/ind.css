@@ -154,41 +154,43 @@ flex: 1;
 .lanyard {
   position: relative;
   z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   align-self: flex-start;
   margin-top: 6px;
+  width: 148px;
+  height: 356px;
 }
 .lanyard-anchor {
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
   width: 16px; height: 16px;
   border-radius: 50%;
   background: var(--gray-400);
   box-shadow: inset 0 2px 3px rgba(0,0,0,.2);
+  z-index: 3;
 }
-.lanyard-arm {
-  transform-origin: top center;
-  will-change: transform;
-}
-.lanyard-strap {
-  width: 14px;
-  height: 130px;
-  margin: 0 auto;
-  background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
-  border-radius: 3px;
-  box-shadow: inset -2px 0 4px rgba(0,0,0,.15);
+.lanyard-rope-canvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 1;
 }
 .lanyard-card {
-  position: relative;
+  position: absolute;
+  top: 0; left: 50%;
   width: 148px;
   height: 208px;
-  margin: -6px auto 0;
+  margin-left: -74px;
   background: var(--white);
   border-radius: 14px;
   box-shadow: 0 22px 44px rgba(0,0,0,.22), 0 4px 10px rgba(0,0,0,.08);
   cursor: grab;
   user-select: none;
   touch-action: none;
+  z-index: 2;
+  transform-origin: top center;
+  will-change: transform;
 }
 .lanyard-card.dragging { cursor: grabbing; }
 .lanyard-card-clip {

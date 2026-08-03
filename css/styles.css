@@ -128,7 +128,7 @@ nav.solid .nav-badge-scrolled{opacity:1}
 
 /* Menu footer */
 .menu-foot{
-  position:absolute;bottom:28px;left:10vw;right:40px;
+  position:absolute;bottom:28px;left:10vw;right:40px;z-index:1;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   flex-wrap:wrap;
 }
@@ -452,6 +452,8 @@ footer{background:#080808;padding:52px 48px 32px}
 
 /* New single-column wrapper */
 .menu-single-col {
+  position: relative;
+  z-index: 1;
   flex: 1;
   display: flex;
   flex-direction: column;

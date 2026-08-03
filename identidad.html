@@ -12,7 +12,8 @@
 <!-- ══ NAV ══ -->
 <nav id="nav" class="spotlight">
   <a href="index.html" class="nav-logo">
-    <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge">
+    <img src="img/hex.png" alt="Logo Alimentos Mary" class="nav-badge nav-badge-default">
+    <img src="img/logo.png" alt="Logo Alimentos Mary" class="nav-badge nav-badge-scrolled">
   </a>
   <button class="nav-btn" id="menuBtn" aria-label="Abrir menú">
     <span></span><span></span><span></span>
@@ -21,7 +22,7 @@
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ══ MENU OVERLAY ══ -->
-<div class="menu-ov" id="menuOv" role="dialog" aria-modal="true">
+<div class="menu-ov spotlight" id="menuOv" role="dialog" aria-modal="true">
   <div class="menu-single-col">
     <ul class="menu-list">
       <li class="menu-item">
@@ -187,17 +188,15 @@
         <div class="elem-pantone-bg">485</div>
 
         <div class="lanyard" id="lanyard">
-          <div class="lanyard-anchor"></div>
-          <div class="lanyard-arm" id="lanyardArm">
-            <div class="lanyard-strap"></div>
-            <div class="lanyard-card" id="lanyardCard">
-              <div class="lanyard-card-clip"></div>
-              <div class="lanyard-card-face">
-                <img src="img/logo.png" alt="Mary" class="lanyard-card-logo">
-                <div class="lanyard-card-divider"></div>
-                <div class="lanyard-card-name">Alimentos Mary C.A.</div>
-                <div class="lanyard-card-tag">Pantone 485</div>
-              </div>
+          <div class="lanyard-anchor" id="lanyardAnchor"></div>
+          <canvas class="lanyard-rope-canvas" id="lanyardRopeCanvas"></canvas>
+          <div class="lanyard-card" id="lanyardCard">
+            <div class="lanyard-card-clip"></div>
+            <div class="lanyard-card-face">
+              <img src="img/logo.png" alt="Mary" class="lanyard-card-logo">
+              <div class="lanyard-card-divider"></div>
+              <div class="lanyard-card-name">Alimentos Mary C.A.</div>
+              <div class="lanyard-card-tag">Pantone 485</div>
             </div>
           </div>
         </div>
