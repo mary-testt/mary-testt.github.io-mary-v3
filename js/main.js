@@ -35,7 +35,8 @@ document.getElementById('btnEn')?.addEventListener('click', () => setLang('en'))
 // ════════════════════════════════════════
 function navigate(href) {
   document.body.classList.add('page-leaving');
-  setTimeout(() => { location.href = href; }, 320);
+  showPageLoader();
+  setTimeout(() => { location.href = href; }, 600);
 }
 
 // Fade in on load

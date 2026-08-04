@@ -128,7 +128,7 @@ nav.solid .nav-badge-scrolled{opacity:1}
 
 /* Menu footer */
 .menu-foot{
-  position:absolute;bottom:28px;left:10vw;right:40px;
+  position:absolute;bottom:28px;left:10vw;right:40px;z-index:1;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   flex-wrap:wrap;
 }
@@ -452,6 +452,8 @@ footer{background:#080808;padding:52px 48px 32px}
 
 /* New single-column wrapper */
 .menu-single-col {
+  position: relative;
+  z-index: 1;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -1421,7 +1423,7 @@ h1, h2, h3 {
 ════════════════════════════════════════ */
 body {
   opacity: 0;
-  transition: opacity .32s var(--ease);
+  transition: opacity .6s var(--ease);
 }
 body.page-ready   { opacity: 1; }
 body.page-leaving { opacity: 0 !important; pointer-events: none; }
@@ -1453,9 +1455,33 @@ body.page-leaving { opacity: 0 !important; pointer-events: none; }
   transition:transform .1s linear;z-index:2999;pointer-events:none;
 }
 
+/* Page loader — shown between HTML pages. Injected as a sibling of <body>
+   (not a descendant) so it stays fully visible while body fades out/in
+   during the existing page-leaving/page-ready transition. */
+.page-loader{
+  position:fixed;inset:0;z-index:5000;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--red);
+  opacity:0;pointer-events:none;
+  transition:opacity .4s var(--ease);
+}
+.page-loader.show{opacity:1;pointer-events:all}
+
+/* From Uiverse.io by Leoodaviid */
+.loader-container{position:relative;display:flex;justify-content:center;align-items:center}
+.loader{width:104px;height:104px;border-radius:50%;animation:spin 1.8s linear infinite}
+@keyframes spin{
+  0%   { transform:rotate(0deg);   box-shadow:0 -1px 0 rgba(255,255,255,.4); }
+  50%  { transform:rotate(180deg); box-shadow:0 -1px 0 rgba(255,255,255,.4); }
+  100% { transform:rotate(360deg); box-shadow:0 -1px 0 rgba(255,255,255,.4); }
+}
+/* Mary logo centered inside the spinning ring */
+.loader-logo{position:absolute;width:84px;height:auto;pointer-events:none}
+
 @media (prefers-reduced-motion: reduce){
   .scroll-progress{transition:none}
   .tr-line-inner{transition-duration:.01ms}
   .carousel-track{animation:none}
+  .loader{animation:none}
 }
 
