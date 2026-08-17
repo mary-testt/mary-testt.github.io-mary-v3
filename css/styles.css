@@ -177,6 +177,28 @@ nav.solid .nav-badge-scrolled{opacity:1}
   font-family:var(--font);font-weight:300;
   text-transform:none;letter-spacing:.08em;
 }
+
+/* Word Rotate — swaps between two full phrases with a vertical slide */
+.hero-tagline.wr-rotator{
+  position:relative;overflow:hidden;
+  height:1.5em;line-height:1.5em;
+  align-self:stretch;
+}
+.hero-tagline.wr-rotator .wr-slide{
+  position:absolute;left:0;right:0;top:0;
+  display:block;text-align:center;white-space:nowrap;
+  transform:translateY(100%);opacity:0;
+  transition:transform .6s var(--ease),opacity .6s var(--ease);
+}
+.hero-tagline.wr-rotator .wr-slide.wr-active{
+  transform:translateY(0);opacity:1;
+}
+.hero-tagline.wr-rotator .wr-slide.wr-exit{
+  transform:translateY(-100%);opacity:0;
+}
+.hero-tagline.wr-rotator .wr-slide.wr-enter-from{
+  transition:none;transform:translateY(100%);opacity:0;
+}
 .hero-scroll{
   position:absolute;bottom:32px;left:50%;transform:translateX(-50%);width: 0%;;
   z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;

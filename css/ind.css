@@ -18,8 +18,7 @@ margin: 0 auto;
 position: relative;
 z-index: 2;
 display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 80px;
+grid-template-columns: 1fr;
 align-items: center;
 }
 .page-hero-kicker {

@@ -98,6 +98,37 @@ window.addEventListener('scroll', () => {
 });
 
 // ════════════════════════════════════════
+//  HERO — tagline rotate (full phrases)
+// ════════════════════════════════════════
+document.querySelectorAll('.wr-rotator').forEach(el => {
+  const slides = el.querySelectorAll('.wr-slide');
+  if (slides.length < 2) return;
+
+  const ROTATE_MS = 4200; // time each phrase stays visible
+  const ANIM_MS   = 600;  // must match the CSS transition duration
+  let i = 0;
+
+  setInterval(() => {
+    const cur  = slides[i];
+    i = (i + 1) % slides.length;
+    const next = slides[i];
+
+    cur.classList.remove('wr-active');
+    cur.classList.add('wr-exit');
+    next.classList.add('wr-active');
+
+    setTimeout(() => {
+      // Silently reset the outgoing slide below the fold so it's ready
+      // to re-enter on its next turn, without an extra visible jump.
+      cur.classList.remove('wr-exit');
+      cur.classList.add('wr-enter-from');
+      void cur.offsetWidth; // force reflow
+      cur.classList.remove('wr-enter-from');
+    }, ANIM_MS);
+  }, ROTATE_MS);
+});
+
+// ════════════════════════════════════════
 //  REVEAL on scroll
 // ════════════════════════════════════════
 const obs = new IntersectionObserver(
